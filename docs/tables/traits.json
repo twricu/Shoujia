@@ -1,0 +1,120 @@
+{
+  "_source": "D40 §13、D41 §6。mods 为对基础属性的加减；天生特质从全部特质中抽，天命三选一只从 positive 为 true 的特质中抽（D23 §2、§5）",
+  "traits": [
+    {
+      "id": "brave",
+      "name": "骁勇",
+      "positive": true,
+      "mods": {
+        "courage": 10
+      },
+      "desc": "见血不退，临阵胆气过人"
+    },
+    {
+      "id": "sturdy",
+      "name": "健壮",
+      "positive": true,
+      "mods": {
+        "vitality": 10
+      },
+      "desc": "体格魁梧，比常人更经得起刀剑劈砍"
+    },
+    {
+      "id": "nimble",
+      "name": "敏捷",
+      "positive": true,
+      "mods": {
+        "agility": 10
+      },
+      "desc": "步履轻捷，进退闪挪皆快人一步"
+    },
+    {
+      "id": "shrewd",
+      "name": "机敏",
+      "positive": true,
+      "mods": {
+        "intellect": 10
+      },
+      "desc": "心思活络，临战领悟军令尤为通透"
+    },
+    {
+      "id": "ironbone",
+      "name": "铁骨",
+      "positive": true,
+      "mods": {
+        "vitality": 6,
+        "courage": 6
+      },
+      "desc": "筋骨硬朗，哪怕负伤亦不肯轻退半步"
+    },
+    {
+      "id": "agile",
+      "name": "矫健",
+      "positive": true,
+      "mods": {
+        "agility": 6,
+        "vitality": 6
+      },
+      "desc": "动作舒展利落，动静间皆带锐劲"
+    },
+    {
+      "id": "steadfast",
+      "name": "沉毅",
+      "positive": true,
+      "mods": {
+        "courage": 6,
+        "intellect": 6
+      },
+      "desc": "处变不惊，乱军之中仍守得住心神"
+    },
+    {
+      "id": "fierce",
+      "name": "悍勇",
+      "positive": true,
+      "mods": {
+        "courage": 6,
+        "agility": 6
+      },
+      "desc": "杀性极重，搏命厮杀时气势逼人"
+    },
+    {
+      "id": "veteran",
+      "name": "百战",
+      "positive": true,
+      "mods": {
+        "vitality": 4,
+        "agility": 4,
+        "courage": 4
+      },
+      "desc": "经年摸爬滚打，浑身上下皆是实战磨出的硬功"
+    },
+    {
+      "id": "timid",
+      "name": "怯战",
+      "positive": false,
+      "mods": {
+        "courage": -10
+      },
+      "desc": "听到金鼓喊杀便心慌腿软，阵中极易动摇"
+    },
+    {
+      "id": "frail",
+      "name": "体弱",
+      "positive": false,
+      "mods": {
+        "vitality": -10
+      },
+      "desc": "自幼缺衣少食，身子单薄难承重创"
+    },
+    {
+      "id": "sluggish",
+      "name": "迟钝",
+      "positive": false,
+      "mods": {
+        "agility": -6,
+        "intellect": -4
+      },
+      "desc": "反应木讷，行阵接战总慢半拍"
+    }
+  ]
+}

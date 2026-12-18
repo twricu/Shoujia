@@ -1,0 +1,105 @@
+{
+  "_source": "D40 §13、D42 §2。一把武器上所有词条的同名 effect 字段先相加再代入公式：atkPct 词条攻击，intervalPct 词条攻击间隔，penAdd 词条破甲，maxHpPct 词条生命，speedPct 词条速度，rangePct 词条距离，moraleAdd 词条士气。weaponTypes 为可出现的武器子类，3 阶武器只从中抽",
+  "affixes": [
+    {
+      "id": "sharp",
+      "name": "锋利",
+      "effect": {
+        "atkPct": 0.1
+      },
+      "weaponTypes": [
+        "ring_sword",
+        "spear",
+        "ji",
+        "bow",
+        "crossbow",
+        "lance"
+      ]
+    },
+    {
+      "id": "swift",
+      "name": "轻灵",
+      "effect": {
+        "intervalPct": -0.1
+      },
+      "weaponTypes": [
+        "ring_sword",
+        "spear",
+        "ji",
+        "bow",
+        "crossbow",
+        "lance"
+      ]
+    },
+    {
+      "id": "piercing",
+      "name": "破甲",
+      "effect": {
+        "penAdd": 10
+      },
+      "weaponTypes": [
+        "ring_sword",
+        "spear",
+        "ji",
+        "crossbow",
+        "lance"
+      ]
+    },
+    {
+      "id": "tough",
+      "name": "坚韧",
+      "effect": {
+        "maxHpPct": 0.1
+      },
+      "weaponTypes": [
+        "ring_sword",
+        "spear",
+        "ji",
+        "lance"
+      ]
+    },
+    {
+      "id": "gale",
+      "name": "疾风",
+      "effect": {
+        "speedPct": 0.08
+      },
+      "weaponTypes": [
+        "ring_sword",
+        "spear",
+        "ji",
+        "bow",
+        "crossbow",
+        "lance"
+      ]
+    },
+    {
+      "id": "reach",
+      "name": "修远",
+      "effect": {
+        "rangePct": 0.1
+      },
+      "weaponTypes": [
+        "spear",
+        "ji",
+        "bow",
+        "crossbow"
+      ]
+    },
+    {
+      "id": "valor",
+      "name": "振威",
+      "effect": {
+        "moraleAdd": 5
+      },
+      "weaponTypes": [
+        "ring_sword",
+        "spear",
+        "ji",
+        "bow",
+        "crossbow",
+        "lance"
+      ]
+    }
+  ]
+}

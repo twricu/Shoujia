@@ -1,0 +1,51 @@
+{
+  "_source": "D40 §7、D42 §3",
+  "types": {
+    "none": {
+      "name": "无甲",
+      "isItem": false,
+      "tiers": {
+        "0": {
+          "name": "无甲",
+          "armor": 0
+        }
+      }
+    },
+    "light": {
+      "name": "轻甲",
+      "isItem": true,
+      "tiers": {
+        "1": {
+          "name": "粗革轻甲",
+          "armor": 15
+        },
+        "2": {
+          "name": "犀皮轻甲",
+          "armor": 22
+        },
+        "3": {
+          "name": "细鳞轻甲",
+          "armor": 28
+        }
+      }
+    },
+    "heavy": {
+      "name": "重甲",
+      "isItem": true,
+      "tiers": {
+        "1": {
+          "name": "铁片重甲",
+          "armor": 30
+        },
+        "2": {
+          "name": "百炼铁铠",
+          "armor": 40
+        },
+        "3": {
+          "name": "玄铁重铠",
+          "armor": 48
+        }
+      }
+    }
+  }
+}

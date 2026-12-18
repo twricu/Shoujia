@@ -1,0 +1,53 @@
+{
+  "_source": "D25 §8、D41 §5。mechanic 为专属机制的 ID（规则见 D25 §8.1，数值见 D42 §2 的 unique.* 键），没有为 null",
+  "uniques": [
+    {
+      "id": "minghong",
+      "name": "鸣鸿",
+      "tier": 5,
+      "weaponType": "ring_sword",
+      "affixes": [],
+      "mechanic": {
+        "id": "yinxue",
+        "name": "饮血鸣锋"
+      },
+      "sourceSite": "S10"
+    },
+    {
+      "id": "wuhao",
+      "name": "乌号",
+      "tier": 5,
+      "weaponType": "bow",
+      "affixes": [],
+      "mechanic": {
+        "id": "jingxian",
+        "name": "惊弦落胆"
+      },
+      "sourceSite": "S27"
+    },
+    {
+      "id": "juepin_a",
+      "name": "镇朔",
+      "tier": 4,
+      "weaponType": "ji",
+      "affixes": [
+        "sharp",
+        "piercing"
+      ],
+      "mechanic": null,
+      "sourceSite": "S17"
+    },
+    {
+      "id": "juepin_b",
+      "name": "赤电",
+      "tier": 4,
+      "weaponType": "lance",
+      "affixes": [
+        "sharp",
+        "tough"
+      ],
+      "mechanic": null,
+      "sourceSite": "S24"
+    }
+  ]
+}

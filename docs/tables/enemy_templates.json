@@ -1,0 +1,570 @@
+{
+  "_source": "D21 §6、§11。realm 为境界 1~7；rows[0] 是增长单位；total 含具名首领、不含增长；fist 的 tier 为 null；所有敌兵相性与武器一致；raidByStage 是每个阶段的游寇模板",
+  "raidByStage": {
+    "1": "G_RAID_S1",
+    "2": "G_RAID_S2"
+  },
+  "templates": {
+    "G_S1_A": {
+      "total": 4,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 1,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 1
+        },
+        {
+          "weapon": "spear",
+          "tier": 1,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 1
+        },
+        {
+          "weapon": "fist",
+          "tier": null,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 2
+        }
+      ],
+      "named": null
+    },
+    "G_S1_B": {
+      "total": 6,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 1,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 2
+        },
+        {
+          "weapon": "spear",
+          "tier": 1,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 2
+        },
+        {
+          "weapon": "bow",
+          "tier": 1,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 2
+        }
+      ],
+      "named": null
+    },
+    "G_S1_ARMORY": {
+      "total": 8,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 3
+        },
+        {
+          "weapon": "spear",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 2
+        },
+        {
+          "weapon": "bow",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 2
+        },
+        {
+          "weapon": "lance",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 1
+        }
+      ],
+      "named": null
+    },
+    "G_S1_BOSS": {
+      "total": 12,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 4
+        },
+        {
+          "weapon": "ji",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 2
+        },
+        {
+          "weapon": "bow",
+          "tier": 1,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 3
+        },
+        {
+          "weapon": "lance",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 2
+        }
+      ],
+      "named": {
+        "name": "公孙磐",
+        "weapon": "ring_sword",
+        "tier": 2,
+        "armor": "heavy",
+        "armorTier": 1,
+        "realm": 2
+      }
+    },
+    "G_RAID_S1": {
+      "total": 5,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 1,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 2
+        },
+        {
+          "weapon": "spear",
+          "tier": 1,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 1
+        },
+        {
+          "weapon": "fist",
+          "tier": null,
+          "armor": "none",
+          "armorTier": 0,
+          "realm": 1,
+          "count": 2
+        }
+      ],
+      "named": null
+    },
+    "G_RAID_S2": {
+      "total": 10,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 4
+        },
+        {
+          "weapon": "spear",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "bow",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "lance",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        }
+      ],
+      "named": null
+    },
+    "G_S2_A": {
+      "total": 10,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 3
+        },
+        {
+          "weapon": "spear",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 2
+        },
+        {
+          "weapon": "bow",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 3
+        },
+        {
+          "weapon": "lance",
+          "tier": 1,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 1,
+          "count": 2
+        }
+      ],
+      "named": null
+    },
+    "G_S2_B": {
+      "total": 14,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 4
+        },
+        {
+          "weapon": "ji",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "spear",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "bow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 4
+        },
+        {
+          "weapon": "lance",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        }
+      ],
+      "named": null
+    },
+    "G_S2_C": {
+      "total": 16,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 5
+        },
+        {
+          "weapon": "ji",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 3
+        },
+        {
+          "weapon": "bow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 2,
+          "realm": 2,
+          "count": 4
+        },
+        {
+          "weapon": "crossbow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 2,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "lance",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 2,
+          "realm": 2,
+          "count": 2
+        }
+      ],
+      "named": null
+    },
+    "G_S2_WARLORD_A": {
+      "total": 20,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 6
+        },
+        {
+          "weapon": "ji",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 3
+        },
+        {
+          "weapon": "spear",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "bow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 4
+        },
+        {
+          "weapon": "crossbow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "lance",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        }
+      ],
+      "named": {
+        "name": "耿岳",
+        "weapon": "ji",
+        "tier": 2,
+        "armor": "heavy",
+        "armorTier": 2,
+        "realm": 3
+      }
+    },
+    "G_S2_WARLORD_B": {
+      "total": 20,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 5
+        },
+        {
+          "weapon": "ji",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "spear",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "bow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 4
+        },
+        {
+          "weapon": "crossbow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 2
+        },
+        {
+          "weapon": "lance",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 1,
+          "realm": 2,
+          "count": 4
+        }
+      ],
+      "named": {
+        "name": "严骋",
+        "weapon": "lance",
+        "tier": 2,
+        "armor": "heavy",
+        "armorTier": 2,
+        "realm": 3
+      }
+    },
+    "G_S2_HUNT": {
+      "total": 12,
+      "rows": [
+        {
+          "weapon": "bow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 2,
+          "realm": 3,
+          "count": 6
+        },
+        {
+          "weapon": "crossbow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 2,
+          "realm": 3,
+          "count": 2
+        },
+        {
+          "weapon": "lance",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 2,
+          "realm": 3,
+          "count": 3
+        }
+      ],
+      "named": {
+        "name": "申屠隼",
+        "weapon": "bow",
+        "tier": 2,
+        "armor": "light",
+        "armorTier": 2,
+        "realm": 3
+      }
+    },
+    "G_S2_FINAL": {
+      "total": 28,
+      "rows": [
+        {
+          "weapon": "ring_sword",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 2,
+          "realm": 3,
+          "count": 8
+        },
+        {
+          "weapon": "ji",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 2,
+          "realm": 3,
+          "count": 4
+        },
+        {
+          "weapon": "spear",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 1,
+          "realm": 3,
+          "count": 2
+        },
+        {
+          "weapon": "bow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 2,
+          "realm": 3,
+          "count": 6
+        },
+        {
+          "weapon": "crossbow",
+          "tier": 2,
+          "armor": "light",
+          "armorTier": 2,
+          "realm": 3,
+          "count": 3
+        },
+        {
+          "weapon": "lance",
+          "tier": 2,
+          "armor": "heavy",
+          "armorTier": 1,
+          "realm": 3,
+          "count": 4
+        }
+      ],
+      "named": {
+        "name": "桓镇",
+        "weapon": "ring_sword",
+        "tier": 3,
+        "armor": "heavy",
+        "armorTier": 2,
+        "realm": 4
+      }
+    }
+  }
+}

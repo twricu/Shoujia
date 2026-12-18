@@ -1,0 +1,47 @@
+{
+  "_source": "D40 §9、D42 §4 §10、D23 §5。realm 从 1 开始；cultThreshold 为累计修为阈值；每次破境都触发天命三选一",
+  "realms": [
+    {
+      "realm": 1,
+      "name": "凡胎",
+      "mult": 1,
+      "cultThreshold": 0
+    },
+    {
+      "realm": 2,
+      "name": "淬体",
+      "mult": 1.15,
+      "cultThreshold": 15
+    },
+    {
+      "realm": 3,
+      "name": "锻骨",
+      "mult": 1.35,
+      "cultThreshold": 90
+    },
+    {
+      "realm": 4,
+      "name": "凝煞",
+      "mult": 1.6,
+      "cultThreshold": 465
+    },
+    {
+      "realm": 5,
+      "name": "破军",
+      "mult": 1.9,
+      "cultThreshold": 2340
+    },
+    {
+      "realm": 6,
+      "name": "宗师",
+      "mult": 2.3,
+      "cultThreshold": 11715
+    },
+    {
+      "realm": 7,
+      "name": "无双",
+      "mult": 2.8,
+      "cultThreshold": 58590
+    }
+  ]
+}

@@ -1,0 +1,951 @@
+{
+  "_source": "D21 §1、§10。sites 是据点，waypoints 是节点（raidSpawn 为游寇出没点）；pos 为 100×100 画布坐标，y 向上；进入第二阶段前不能进入 region 2；buildings 是初始建筑，按槽位顺序",
+  "sites": [
+    {
+      "id": "S01",
+      "name": "临山寨",
+      "kind": "city",
+      "terrain": null,
+      "level": 1,
+      "owner": "player",
+      "garrison": null,
+      "buildings": [
+        {
+          "building": "forge",
+          "level": 1
+        }
+      ],
+      "region": 1,
+      "adjacent": [
+        "S02",
+        "S03",
+        "W02"
+      ],
+      "pos": {
+        "x": 6,
+        "y": 50
+      }
+    },
+    {
+      "id": "S02",
+      "name": "东坡原",
+      "kind": "rural",
+      "terrain": "plain",
+      "level": null,
+      "owner": "player",
+      "garrison": null,
+      "buildings": [
+        {
+          "building": "farm",
+          "level": 1
+        }
+      ],
+      "region": 1,
+      "adjacent": [
+        "S01",
+        "S05",
+        "W02"
+      ],
+      "pos": {
+        "x": 12,
+        "y": 64
+      }
+    },
+    {
+      "id": "S03",
+      "name": "北石坡",
+      "kind": "rural",
+      "terrain": "hill",
+      "level": null,
+      "owner": "neutral",
+      "garrison": null,
+      "buildings": [],
+      "region": 1,
+      "adjacent": [
+        "S01",
+        "S04",
+        "W02"
+      ],
+      "pos": {
+        "x": 12,
+        "y": 36
+      }
+    },
+    {
+      "id": "S04",
+      "name": "北山林",
+      "kind": "rural",
+      "terrain": "forest",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S1_A",
+      "buildings": [],
+      "region": 1,
+      "adjacent": [
+        "S03",
+        "W04"
+      ],
+      "pos": {
+        "x": 14,
+        "y": 16
+      }
+    },
+    {
+      "id": "S05",
+      "name": "西河渡",
+      "kind": "rural",
+      "terrain": "river",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S1_A",
+      "buildings": [],
+      "region": 1,
+      "adjacent": [
+        "S02",
+        "W01",
+        "W03"
+      ],
+      "pos": {
+        "x": 16,
+        "y": 84
+      }
+    },
+    {
+      "id": "S06",
+      "name": "东岩岭",
+      "kind": "rural",
+      "terrain": "hill",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S1_B",
+      "buildings": [],
+      "region": 1,
+      "adjacent": [
+        "W02",
+        "W03",
+        "W05"
+      ],
+      "pos": {
+        "x": 26,
+        "y": 68
+      }
+    },
+    {
+      "id": "S07",
+      "name": "黑松林",
+      "kind": "rural",
+      "terrain": "forest",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S1_A",
+      "buildings": [],
+      "region": 1,
+      "adjacent": [
+        "S12",
+        "W02",
+        "W04"
+      ],
+      "pos": {
+        "x": 26,
+        "y": 32
+      }
+    },
+    {
+      "id": "S08",
+      "name": "古秦武库",
+      "kind": "wonder",
+      "terrain": null,
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S1_ARMORY",
+      "buildings": [],
+      "region": 1,
+      "adjacent": [
+        "W03",
+        "W05"
+      ],
+      "pos": {
+        "x": 38,
+        "y": 82
+      }
+    },
+    {
+      "id": "S09",
+      "name": "广平川",
+      "kind": "rural",
+      "terrain": "plain",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S1_B",
+      "buildings": [],
+      "region": 1,
+      "adjacent": [
+        "S12",
+        "W02",
+        "W05"
+      ],
+      "pos": {
+        "x": 32,
+        "y": 50
+      }
+    },
+    {
+      "id": "S10",
+      "name": "临山城",
+      "kind": "city",
+      "terrain": null,
+      "level": 2,
+      "owner": "xianwei",
+      "garrison": "G_S1_BOSS",
+      "buildings": [
+        {
+          "building": "forge",
+          "level": 1
+        },
+        {
+          "building": "barracks",
+          "level": 1
+        }
+      ],
+      "region": 1,
+      "adjacent": [
+        "S12",
+        "W05",
+        "W06"
+      ],
+      "pos": {
+        "x": 46,
+        "y": 50
+      }
+    },
+    {
+      "id": "S11",
+      "name": "断石隘",
+      "kind": "rural",
+      "terrain": "pass",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S1_A",
+      "buildings": [],
+      "region": 1,
+      "adjacent": [
+        "S12",
+        "W04"
+      ],
+      "pos": {
+        "x": 36,
+        "y": 16
+      }
+    },
+    {
+      "id": "S12",
+      "name": "石门坡",
+      "kind": "rural",
+      "terrain": "hill",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S1_B",
+      "buildings": [],
+      "region": 1,
+      "adjacent": [
+        "S07",
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "pos": {
+        "x": 40,
+        "y": 32
+      }
+    },
+    {
+      "id": "S13",
+      "name": "云中边邑",
+      "kind": "city",
+      "terrain": null,
+      "level": 1,
+      "owner": "neutral",
+      "garrison": "G_S2_A",
+      "buildings": [
+        {
+          "building": "granary",
+          "level": 1
+        }
+      ],
+      "region": 2,
+      "adjacent": [
+        "S14",
+        "S18",
+        "S19",
+        "W07"
+      ],
+      "pos": {
+        "x": 60,
+        "y": 50
+      }
+    },
+    {
+      "id": "S14",
+      "name": "河口滩",
+      "kind": "rural",
+      "terrain": "river",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S2_A",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "S13",
+        "W06"
+      ],
+      "pos": {
+        "x": 54,
+        "y": 60
+      }
+    },
+    {
+      "id": "S15",
+      "name": "北原坪",
+      "kind": "rural",
+      "terrain": "plain",
+      "level": null,
+      "owner": "warlord_a",
+      "garrison": "G_S2_B",
+      "buildings": [
+        {
+          "building": "farm",
+          "level": 1
+        }
+      ],
+      "region": 2,
+      "adjacent": [
+        "S17",
+        "W07"
+      ],
+      "pos": {
+        "x": 72,
+        "y": 70
+      }
+    },
+    {
+      "id": "S16",
+      "name": "黑石岭",
+      "kind": "rural",
+      "terrain": "hill",
+      "level": null,
+      "owner": "warlord_a",
+      "garrison": "G_S2_B",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "W07",
+        "W08",
+        "R3"
+      ],
+      "pos": {
+        "x": 62,
+        "y": 80
+      }
+    },
+    {
+      "id": "S17",
+      "name": "朔风堡",
+      "kind": "city",
+      "terrain": null,
+      "level": 2,
+      "owner": "warlord_a",
+      "garrison": "G_S2_WARLORD_A",
+      "buildings": [
+        {
+          "building": "barracks",
+          "level": 1
+        },
+        {
+          "building": "granary",
+          "level": 1
+        }
+      ],
+      "region": 2,
+      "adjacent": [
+        "S15",
+        "S25",
+        "W08"
+      ],
+      "pos": {
+        "x": 80,
+        "y": 80
+      }
+    },
+    {
+      "id": "S18",
+      "name": "河曲林",
+      "kind": "rural",
+      "terrain": "forest",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S2_A",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "S13",
+        "W06"
+      ],
+      "pos": {
+        "x": 54,
+        "y": 38
+      }
+    },
+    {
+      "id": "S19",
+      "name": "云水渡",
+      "kind": "rural",
+      "terrain": "river",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S2_A",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "S13",
+        "W09"
+      ],
+      "pos": {
+        "x": 66,
+        "y": 40
+      }
+    },
+    {
+      "id": "S20",
+      "name": "南原邑",
+      "kind": "city",
+      "terrain": null,
+      "level": 1,
+      "owner": "warlord_b",
+      "garrison": "G_S2_B",
+      "buildings": [
+        {
+          "building": "office",
+          "level": 1
+        }
+      ],
+      "region": 2,
+      "adjacent": [
+        "S21",
+        "W09"
+      ],
+      "pos": {
+        "x": 64,
+        "y": 20
+      }
+    },
+    {
+      "id": "S21",
+      "name": "南原野",
+      "kind": "rural",
+      "terrain": "plain",
+      "level": null,
+      "owner": "warlord_b",
+      "garrison": "G_S2_B",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "S20",
+        "S23",
+        "W10"
+      ],
+      "pos": {
+        "x": 74,
+        "y": 12
+      }
+    },
+    {
+      "id": "S22",
+      "name": "赤铁岭",
+      "kind": "rural",
+      "terrain": "hill",
+      "level": null,
+      "owner": "warlord_b",
+      "garrison": "G_S2_B",
+      "buildings": [
+        {
+          "building": "mine",
+          "level": 1
+        }
+      ],
+      "region": 2,
+      "adjacent": [
+        "S24",
+        "W09"
+      ],
+      "pos": {
+        "x": 76,
+        "y": 34
+      }
+    },
+    {
+      "id": "S23",
+      "name": "南山隘",
+      "kind": "rural",
+      "terrain": "pass",
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S2_A",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "S21",
+        "R4"
+      ],
+      "pos": {
+        "x": 58,
+        "y": 8
+      }
+    },
+    {
+      "id": "S24",
+      "name": "赤骁寨",
+      "kind": "city",
+      "terrain": null,
+      "level": 2,
+      "owner": "warlord_b",
+      "garrison": "G_S2_WARLORD_B",
+      "buildings": [
+        {
+          "building": "forge",
+          "level": 1
+        },
+        {
+          "building": "office",
+          "level": 1
+        }
+      ],
+      "region": 2,
+      "adjacent": [
+        "S22",
+        "S26",
+        "W10"
+      ],
+      "pos": {
+        "x": 86,
+        "y": 24
+      }
+    },
+    {
+      "id": "S25",
+      "name": "玄矿岭",
+      "kind": "rural",
+      "terrain": "hill",
+      "level": null,
+      "owner": "junshou",
+      "garrison": "G_S2_C",
+      "buildings": [
+        {
+          "building": "mine",
+          "level": 1
+        }
+      ],
+      "region": 2,
+      "adjacent": [
+        "S17",
+        "S27",
+        "W11"
+      ],
+      "pos": {
+        "x": 88,
+        "y": 70
+      }
+    },
+    {
+      "id": "S26",
+      "name": "云津渡",
+      "kind": "rural",
+      "terrain": "river",
+      "level": null,
+      "owner": "junshou",
+      "garrison": "G_S2_C",
+      "buildings": [
+        {
+          "building": "market",
+          "level": 1
+        }
+      ],
+      "region": 2,
+      "adjacent": [
+        "S24",
+        "S27"
+      ],
+      "pos": {
+        "x": 90,
+        "y": 40
+      }
+    },
+    {
+      "id": "S27",
+      "name": "古猎场",
+      "kind": "wonder",
+      "terrain": null,
+      "level": null,
+      "owner": "neutral",
+      "garrison": "G_S2_HUNT",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "S25",
+        "S26",
+        "S28",
+        "S30"
+      ],
+      "pos": {
+        "x": 84,
+        "y": 56
+      }
+    },
+    {
+      "id": "S28",
+      "name": "郡西林",
+      "kind": "rural",
+      "terrain": "forest",
+      "level": null,
+      "owner": "junshou",
+      "garrison": "G_S2_C",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "S27",
+        "W07"
+      ],
+      "pos": {
+        "x": 72,
+        "y": 56
+      }
+    },
+    {
+      "id": "S29",
+      "name": "南原林",
+      "kind": "rural",
+      "terrain": "forest",
+      "level": null,
+      "owner": "warlord_b",
+      "garrison": "G_S2_B",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "W10"
+      ],
+      "pos": {
+        "x": 82,
+        "y": 10
+      }
+    },
+    {
+      "id": "S30",
+      "name": "云中郡治",
+      "kind": "city",
+      "terrain": null,
+      "level": 3,
+      "owner": "junshou",
+      "garrison": "G_S2_FINAL",
+      "buildings": [],
+      "region": 2,
+      "adjacent": [
+        "S27",
+        "W11"
+      ],
+      "pos": {
+        "x": 96,
+        "y": 56
+      }
+    }
+  ],
+  "waypoints": [
+    {
+      "id": "W01",
+      "name": "西河驿",
+      "raidSpawn": false,
+      "region": 1,
+      "adjacent": [
+        "S05",
+        "R1"
+      ],
+      "pos": {
+        "x": 4,
+        "y": 74
+      }
+    },
+    {
+      "id": "W02",
+      "name": "临山路口",
+      "raidSpawn": false,
+      "region": 1,
+      "adjacent": [
+        "S01",
+        "S02",
+        "S03",
+        "S06",
+        "S07",
+        "S09"
+      ],
+      "pos": {
+        "x": 20,
+        "y": 50
+      }
+    },
+    {
+      "id": "W03",
+      "name": "南道驿",
+      "raidSpawn": false,
+      "region": 1,
+      "adjacent": [
+        "S05",
+        "S06",
+        "S08"
+      ],
+      "pos": {
+        "x": 28,
+        "y": 84
+      }
+    },
+    {
+      "id": "W04",
+      "name": "北林驿",
+      "raidSpawn": false,
+      "region": 1,
+      "adjacent": [
+        "S04",
+        "S07",
+        "S11",
+        "R2"
+      ],
+      "pos": {
+        "x": 26,
+        "y": 16
+      }
+    },
+    {
+      "id": "W05",
+      "name": "县前驿",
+      "raidSpawn": false,
+      "region": 1,
+      "adjacent": [
+        "S06",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "pos": {
+        "x": 40,
+        "y": 64
+      }
+    },
+    {
+      "id": "W06",
+      "name": "边关驿",
+      "raidSpawn": false,
+      "region": 2,
+      "adjacent": [
+        "S10",
+        "S14",
+        "S18"
+      ],
+      "pos": {
+        "x": 52,
+        "y": 50
+      }
+    },
+    {
+      "id": "W07",
+      "name": "北原驿",
+      "raidSpawn": false,
+      "region": 2,
+      "adjacent": [
+        "S13",
+        "S15",
+        "S16",
+        "S28"
+      ],
+      "pos": {
+        "x": 64,
+        "y": 64
+      }
+    },
+    {
+      "id": "W08",
+      "name": "北隘口",
+      "raidSpawn": false,
+      "region": 2,
+      "adjacent": [
+        "S16",
+        "S17"
+      ],
+      "pos": {
+        "x": 72,
+        "y": 86
+      }
+    },
+    {
+      "id": "W09",
+      "name": "南原驿",
+      "raidSpawn": false,
+      "region": 2,
+      "adjacent": [
+        "S19",
+        "S20",
+        "S22"
+      ],
+      "pos": {
+        "x": 70,
+        "y": 30
+      }
+    },
+    {
+      "id": "W10",
+      "name": "南隘口",
+      "raidSpawn": false,
+      "region": 2,
+      "adjacent": [
+        "S21",
+        "S24",
+        "S29"
+      ],
+      "pos": {
+        "x": 80,
+        "y": 18
+      }
+    },
+    {
+      "id": "W11",
+      "name": "郡北驿",
+      "raidSpawn": false,
+      "region": 2,
+      "adjacent": [
+        "S25",
+        "S30",
+        "R5"
+      ],
+      "pos": {
+        "x": 92,
+        "y": 66
+      }
+    },
+    {
+      "id": "R1",
+      "name": "西荒古道",
+      "raidSpawn": true,
+      "region": 1,
+      "adjacent": [
+        "W01"
+      ],
+      "pos": {
+        "x": 2,
+        "y": 94
+      }
+    },
+    {
+      "id": "R2",
+      "name": "北山荒口",
+      "raidSpawn": true,
+      "region": 1,
+      "adjacent": [
+        "W04"
+      ],
+      "pos": {
+        "x": 22,
+        "y": 2
+      }
+    },
+    {
+      "id": "R3",
+      "name": "北原荒道",
+      "raidSpawn": true,
+      "region": 2,
+      "adjacent": [
+        "S16"
+      ],
+      "pos": {
+        "x": 60,
+        "y": 96
+      }
+    },
+    {
+      "id": "R4",
+      "name": "南麓荒谷",
+      "raidSpawn": true,
+      "region": 2,
+      "adjacent": [
+        "S23"
+      ],
+      "pos": {
+        "x": 56,
+        "y": 0
+      }
+    },
+    {
+      "id": "R5",
+      "name": "塞外风口",
+      "raidSpawn": true,
+      "region": 2,
+      "adjacent": [
+        "W11"
+      ],
+      "pos": {
+        "x": 100,
+        "y": 84
+      }
+    }
+  ],
+  "raidSpawnsByStage": {
+    "1": [
+      "R1",
+      "R2"
+    ],
+    "2": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ]
+  },
+  "firstCapture": {
+    "S08": {
+      "randomWeapons": [
+        {
+          "tier": 1,
+          "count": 4
+        },
+        {
+          "tier": 2,
+          "count": 2
+        },
+        {
+          "tier": 3,
+          "count": 1
+        }
+      ]
+    },
+    "S10": {
+      "uniques": [
+        "minghong"
+      ],
+      "enterStage": 2
+    },
+    "S17": {
+      "uniques": [
+        "juepin_a"
+      ]
+    },
+    "S24": {
+      "uniques": [
+        "juepin_b"
+      ]
+    },
+    "S27": {
+      "uniques": [
+        "wuhao"
+      ]
+    },
+    "S30": {
+      "victory": true
+    }
+  }
+}

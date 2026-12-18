@@ -1,0 +1,55 @@
+{
+  "_source": "D42 §13、D23 §2。键为资质等级 = 本城军营等级（没有军营为 0）；候选人数看城邑等级（economy.json cities.recruitCards）；区间含两端，取整数",
+  "byQuality": {
+    "0": {
+      "attrMin": 20,
+      "attrMax": 50,
+      "potential": [
+        2,
+        3
+      ],
+      "traitChance": 0.1,
+      "cost": {
+        "coin": 2
+      }
+    },
+    "1": {
+      "attrMin": 35,
+      "attrMax": 65,
+      "potential": [
+        3,
+        4
+      ],
+      "traitChance": 0.5,
+      "cost": {
+        "coin": 4
+      }
+    },
+    "2": {
+      "attrMin": 45,
+      "attrMax": 75,
+      "potential": [
+        4,
+        5
+      ],
+      "traitChance": 1,
+      "cost": {
+        "coin": 6
+      }
+    },
+    "3": {
+      "attrMin": 50,
+      "attrMax": 80,
+      "potential": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "traitChance": 1,
+      "cost": {
+        "coin": 8
+      }
+    }
+  }
+}

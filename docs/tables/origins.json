@@ -1,0 +1,52 @@
+{
+  "_source": "D40 §13、D41 §6",
+  "origins": [
+    {
+      "id": "farmer",
+      "name": "农夫",
+      "mods": {
+        "vitality": 5
+      },
+      "desc": "常年垦地扶犁，耐劳抗打，筋骨扎实"
+    },
+    {
+      "id": "hunter",
+      "name": "猎户",
+      "mods": {
+        "agility": 5
+      },
+      "desc": "惯在山林追逐野兽，脚程轻快稳健"
+    },
+    {
+      "id": "smith",
+      "name": "铁匠",
+      "mods": {
+        "vitality": 3,
+        "courage": 2
+      },
+      "desc": "终日抡锤打铁，膀大腰圆，见惯炉火不怯"
+    },
+    {
+      "id": "frontier",
+      "name": "戍卒",
+      "mods": {
+        "courage": 5
+      },
+      "desc": "曾服边郡兵役，见惯刀兵血火，遇敌不慌"
+    },
+    {
+      "id": "clerk",
+      "name": "胥吏",
+      "mods": {
+        "intellect": 5
+      },
+      "desc": "原是乡县小吏，识字通算，领会军略更快"
+    },
+    {
+      "id": "refugee",
+      "name": "流民",
+      "mods": {},
+      "desc": "战乱中失地流亡的百姓，无一技之长，唯求一口饱饭"
+    }
+  ]
+}

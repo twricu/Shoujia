@@ -1,0 +1,125 @@
+{
+  "_source": "D40",
+  "resources": {
+    "grain": "粮草",
+    "coin": "刀布",
+    "iron": "兵铁",
+    "wood": "木材",
+    "stone": "石材",
+    "prestige": "威望"
+  },
+  "siteKinds": {
+    "city": {
+      "name": "城邑",
+      "levelNames": {
+        "1": "聚落",
+        "2": "县邑",
+        "3": "重镇"
+      }
+    },
+    "rural": {
+      "name": "乡野地块",
+      "levelNames": null
+    },
+    "wonder": {
+      "name": "奇观",
+      "levelNames": null
+    }
+  },
+  "terrains": {
+    "plain": "平原",
+    "forest": "林地",
+    "hill": "山岭",
+    "river": "河津",
+    "pass": "荒隘"
+  },
+  "buildings": {
+    "farm": "屯田",
+    "lumber": "伐木场",
+    "mine": "铁坑",
+    "quarry": "采石场",
+    "market": "乡市",
+    "barracks": "军营",
+    "forge": "锻坊",
+    "office": "市署",
+    "granary": "官仓",
+    "infirmary": "医馆",
+    "wall": "坞壁"
+  },
+  "factions": {
+    "player": {
+      "name": "授甲军"
+    },
+    "neutral": {
+      "name": "乡豪与游寇"
+    },
+    "xianwei": {
+      "name": "临山县署"
+    },
+    "warlord_a": {
+      "name": "朔风坞"
+    },
+    "warlord_b": {
+      "name": "赤骁营"
+    },
+    "junshou": {
+      "name": "云中郡府"
+    }
+  },
+  "unitClasses": {
+    "unarmed": {
+      "name": "乡丁",
+      "selectKey": null,
+      "deployOrder": 2
+    },
+    "blade": {
+      "name": "刀卒",
+      "selectKey": "1",
+      "deployOrder": 0
+    },
+    "polearm": {
+      "name": "戟士",
+      "selectKey": "2",
+      "deployOrder": 1
+    },
+    "archer": {
+      "name": "弓手",
+      "selectKey": "3",
+      "deployOrder": 4
+    },
+    "cavalry": {
+      "name": "游骑",
+      "selectKey": "4",
+      "deployOrder": 3
+    }
+  },
+  "slots": {
+    "weapon": {
+      "name": "主武器"
+    },
+    "armor": {
+      "name": "甲胄"
+    }
+  },
+  "moraleStates": {
+    "high": "高昂",
+    "normal": "正常",
+    "shaken": "动摇",
+    "routed": "溃逃"
+  },
+  "injuries": {
+    "0": "正常",
+    "1": "微伤",
+    "2": "轻伤",
+    "3": "重伤"
+  },
+  "controlModes": {
+    "possess": "亲自操控",
+    "command": "只指挥"
+  },
+  "commands": {
+    "attack": "进攻",
+    "follow": "跟随",
+    "hold": "坚守"
+  }
+}

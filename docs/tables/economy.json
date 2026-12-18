@@ -1,0 +1,206 @@
+{
+  "_source": "D42 §12。cities 的 upgradeCost / upgradeTurns 是升到这一级的费用和施工回合；forge.maxTier 为 0 表示没有锻坊不能锻造",
+  "cities": {
+    "1": {
+      "slots": 2,
+      "recruitCards": 1,
+      "production": {
+        "coin": 2
+      },
+      "upgradeCost": null,
+      "upgradeTurns": null
+    },
+    "2": {
+      "slots": 3,
+      "recruitCards": 2,
+      "production": {
+        "coin": 3
+      },
+      "upgradeCost": {
+        "wood": 20,
+        "stone": 20,
+        "grain": 20
+      },
+      "upgradeTurns": 2
+    },
+    "3": {
+      "slots": 4,
+      "recruitCards": 3,
+      "production": {
+        "coin": 4
+      },
+      "upgradeCost": {
+        "wood": 40,
+        "stone": 40,
+        "grain": 40
+      },
+      "upgradeTurns": 2
+    }
+  },
+  "wonderProduction": {
+    "S08": {
+      "iron": 2
+    },
+    "S27": {
+      "grain": 4
+    }
+  },
+  "stageCaps": {
+    "1": {
+      "roster": 16,
+      "battle": 12
+    },
+    "2": {
+      "roster": 35,
+      "battle": 25
+    }
+  },
+  "forge": {
+    "maxTierRule": "max own forge level",
+    "weapons": {
+      "ring_sword": {
+        "1": {
+          "iron": 4
+        },
+        "2": {
+          "iron": 8
+        },
+        "3": {
+          "iron": 20,
+          "coin": 30
+        }
+      },
+      "spear": {
+        "1": {
+          "iron": 3,
+          "wood": 1
+        },
+        "2": {
+          "iron": 6,
+          "wood": 2
+        },
+        "3": {
+          "iron": 16,
+          "coin": 25,
+          "wood": 4
+        }
+      },
+      "ji": {
+        "1": {
+          "iron": 5
+        },
+        "2": {
+          "iron": 10
+        },
+        "3": {
+          "iron": 24,
+          "coin": 35
+        }
+      },
+      "bow": {
+        "1": {
+          "iron": 4,
+          "wood": 1
+        },
+        "2": {
+          "iron": 8,
+          "wood": 2
+        },
+        "3": {
+          "iron": 20,
+          "coin": 30,
+          "wood": 4
+        }
+      },
+      "crossbow": {
+        "1": {
+          "iron": 6,
+          "wood": 1
+        },
+        "2": {
+          "iron": 12,
+          "wood": 2
+        },
+        "3": {
+          "iron": 28,
+          "coin": 40,
+          "wood": 4
+        }
+      },
+      "lance": {
+        "1": {
+          "iron": 8,
+          "coin": 6,
+          "wood": 1
+        },
+        "2": {
+          "iron": 14,
+          "coin": 10,
+          "wood": 2
+        },
+        "3": {
+          "iron": 30,
+          "coin": 45,
+          "wood": 4
+        }
+      }
+    },
+    "armors": {
+      "light": {
+        "1": {
+          "iron": 3
+        },
+        "2": {
+          "iron": 6
+        },
+        "3": {
+          "iron": 15,
+          "coin": 20
+        }
+      },
+      "heavy": {
+        "1": {
+          "iron": 6
+        },
+        "2": {
+          "iron": 12
+        },
+        "3": {
+          "iron": 30,
+          "coin": 40
+        }
+      }
+    }
+  },
+  "start": {
+    "turn": 1,
+    "stage": 1,
+    "resources": {
+      "grain": 30,
+      "coin": 20,
+      "iron": 12,
+      "wood": 10,
+      "stone": 10,
+      "prestige": 0
+    },
+    "roster": {
+      "count": 5,
+      "quality": 1,
+      "siteId": "S01"
+    },
+    "armory": [
+      {
+        "kind": "weapon",
+        "weaponType": "ring_sword",
+        "tier": 1,
+        "count": 2
+      },
+      {
+        "kind": "weapon",
+        "weaponType": "bow",
+        "tier": 1,
+        "count": 1
+      }
+    ]
+  }
+}

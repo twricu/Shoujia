@@ -1,0 +1,112 @@
+{
+  "_source": "D40 §5~6、D42 §2",
+  "types": {
+    "fist": {
+      "name": "农锄",
+      "class": "unarmed",
+      "atk": 4,
+      "interval": 1,
+      "range": 1,
+      "pen": 0,
+      "ranged": false,
+      "isItem": false
+    },
+    "ring_sword": {
+      "name": "环首刀",
+      "class": "blade",
+      "atk": 10,
+      "interval": 1.2,
+      "range": 1.2,
+      "pen": 5,
+      "ranged": false,
+      "isItem": true
+    },
+    "spear": {
+      "name": "长矛",
+      "class": "polearm",
+      "atk": 9,
+      "interval": 1.4,
+      "range": 2.2,
+      "pen": 5,
+      "ranged": false,
+      "isItem": true
+    },
+    "ji": {
+      "name": "战戟",
+      "class": "polearm",
+      "atk": 12,
+      "interval": 1.8,
+      "range": 2.2,
+      "pen": 25,
+      "ranged": false,
+      "isItem": true
+    },
+    "bow": {
+      "name": "战弓",
+      "class": "archer",
+      "atk": 7,
+      "interval": 1.5,
+      "range": 18,
+      "pen": 0,
+      "ranged": true,
+      "isItem": true
+    },
+    "crossbow": {
+      "name": "劲弩",
+      "class": "archer",
+      "atk": 15,
+      "interval": 3.5,
+      "range": 26,
+      "pen": 35,
+      "ranged": true,
+      "isItem": true
+    },
+    "lance": {
+      "name": "骑槊",
+      "class": "cavalry",
+      "atk": 9,
+      "interval": 1.4,
+      "range": 1.6,
+      "pen": 10,
+      "ranged": false,
+      "isItem": true
+    }
+  },
+  "tiers": {
+    "1": {
+      "name": "凡铁",
+      "color": "#E0E0E0",
+      "atkMult": 1,
+      "forgeable": true,
+      "unique": false
+    },
+    "2": {
+      "name": "百炼",
+      "color": "#4CAF50",
+      "atkMult": 1.28,
+      "forgeable": true,
+      "unique": false
+    },
+    "3": {
+      "name": "宝兵",
+      "color": "#2196F3",
+      "atkMult": 1.5,
+      "forgeable": true,
+      "unique": false
+    },
+    "4": {
+      "name": "绝品",
+      "color": "#9C27B0",
+      "atkMult": 1.75,
+      "forgeable": false,
+      "unique": true
+    },
+    "5": {
+      "name": "镇世",
+      "color": "#FFC107",
+      "atkMult": 2.1,
+      "forgeable": false,
+      "unique": true
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_source": "D40 §10、D42 §10。rank 从 1 开始；cap 为 null 表示不限人数",
+  "ranks": [
+    {
+      "rank": 1,
+      "name": "士卒",
+      "meritReq": 0,
+      "prestigeCost": 0,
+      "cap": null,
+      "salary": 0
+    },
+    {
+      "rank": 2,
+      "name": "伍长",
+      "meritReq": 5,
+      "prestigeCost": 3,
+      "cap": null,
+      "salary": 1
+    },
+    {
+      "rank": 3,
+      "name": "屯长",
+      "meritReq": 15,
+      "prestigeCost": 6,
+      "cap": 3,
+      "salary": 2
+    },
+    {
+      "rank": 4,
+      "name": "军侯",
+      "meritReq": 30,
+      "prestigeCost": 10,
+      "cap": 2,
+      "salary": 3
+    },
+    {
+      "rank": 5,
+      "name": "校尉",
+      "meritReq": 50,
+      "prestigeCost": 15,
+      "cap": 1,
+      "salary": 5
+    },
+    {
+      "rank": 6,
+      "name": "偏将军",
+      "meritReq": 80,
+      "prestigeCost": 25,
+      "cap": 1,
+      "salary": 8
+    },
+    {
+      "rank": 7,
+      "name": "上将军",
+      "meritReq": 120,
+      "prestigeCost": 40,
+      "cap": 1,
+      "salary": 12
+    }
+  ]
+}

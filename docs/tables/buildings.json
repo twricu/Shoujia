@@ -1,0 +1,283 @@
+{
+  "_source": "D21 §8、D42 §12。rural 建筑的 byTerrain 只列可建的地形；production 为每回合产出；upgradeCost 键为目标等级",
+  "buildings": {
+    "farm": {
+      "name": "屯田",
+      "on": "rural",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 5
+      },
+      "byTerrain": {
+        "plain": {
+          "1": {
+            "grain": 9
+          },
+          "2": {
+            "grain": 15
+          },
+          "3": {
+            "grain": 24
+          }
+        },
+        "forest": {
+          "1": {
+            "grain": 3
+          },
+          "2": {
+            "grain": 5
+          },
+          "3": {
+            "grain": 8
+          }
+        },
+        "river": {
+          "1": {
+            "grain": 7
+          },
+          "2": {
+            "grain": 12
+          },
+          "3": {
+            "grain": 19
+          }
+        }
+      }
+    },
+    "lumber": {
+      "name": "伐木场",
+      "on": "rural",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 3,
+        "coin": 2
+      },
+      "byTerrain": {
+        "forest": {
+          "1": {
+            "wood": 6
+          },
+          "2": {
+            "wood": 9
+          },
+          "3": {
+            "wood": 14
+          }
+        },
+        "hill": {
+          "1": {
+            "wood": 4
+          },
+          "2": {
+            "wood": 6
+          },
+          "3": {
+            "wood": 9
+          }
+        }
+      }
+    },
+    "mine": {
+      "name": "铁坑",
+      "on": "rural",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 6,
+        "coin": 3
+      },
+      "byTerrain": {
+        "hill": {
+          "1": {
+            "iron": 5
+          },
+          "2": {
+            "iron": 8
+          },
+          "3": {
+            "iron": 12
+          }
+        }
+      }
+    },
+    "quarry": {
+      "name": "采石场",
+      "on": "rural",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 6,
+        "coin": 3
+      },
+      "byTerrain": {
+        "hill": {
+          "1": {
+            "stone": 6
+          },
+          "2": {
+            "stone": 9
+          },
+          "3": {
+            "stone": 14
+          }
+        },
+        "pass": {
+          "1": {
+            "stone": 4
+          },
+          "2": {
+            "stone": 6
+          },
+          "3": {
+            "stone": 9
+          }
+        }
+      }
+    },
+    "market": {
+      "name": "乡市",
+      "on": "rural",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 4,
+        "stone": 2
+      },
+      "byTerrain": {
+        "plain": {
+          "1": {
+            "coin": 5
+          },
+          "2": {
+            "coin": 8
+          },
+          "3": {
+            "coin": 13
+          }
+        },
+        "river": {
+          "1": {
+            "coin": 8
+          },
+          "2": {
+            "coin": 12
+          },
+          "3": {
+            "coin": 20
+          }
+        }
+      }
+    },
+    "barracks": {
+      "name": "军营",
+      "on": "city",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 8,
+        "stone": 4
+      },
+      "effect": "recruitQuality"
+    },
+    "forge": {
+      "name": "锻坊",
+      "on": "city",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 8,
+        "stone": 6,
+        "iron": 4
+      },
+      "production": {
+        "1": {
+          "iron": 1
+        },
+        "2": {
+          "iron": 2
+        },
+        "3": {
+          "iron": 3
+        }
+      },
+      "effect": "forgeTier"
+    },
+    "office": {
+      "name": "市署",
+      "on": "city",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 8,
+        "stone": 4
+      },
+      "production": {
+        "1": {
+          "coin": 4
+        },
+        "2": {
+          "coin": 7
+        },
+        "3": {
+          "coin": 11
+        }
+      }
+    },
+    "granary": {
+      "name": "官仓",
+      "on": "city",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 8,
+        "stone": 4
+      },
+      "production": {
+        "1": {
+          "grain": 4
+        },
+        "2": {
+          "grain": 7
+        },
+        "3": {
+          "grain": 11
+        }
+      }
+    },
+    "infirmary": {
+      "name": "医馆",
+      "on": "city",
+      "maxLevel": 2,
+      "cost": {
+        "wood": 8,
+        "coin": 6
+      },
+      "effect": "heal"
+    },
+    "wall": {
+      "name": "坞壁",
+      "on": "city",
+      "maxLevel": 3,
+      "cost": {
+        "wood": 4,
+        "stone": 12
+      },
+      "effect": "militia"
+    }
+  },
+  "upgradeCost": {
+    "2": {
+      "wood": 10,
+      "stone": 10
+    },
+    "3": {
+      "wood": 25,
+      "stone": 25
+    }
+  },
+  "buildTurns": {
+    "rural": {
+      "2": 1,
+      "3": 2,
+      "build": 1
+    },
+    "city": {
+      "2": 2,
+      "3": 2,
+      "build": 1
+    }
+  }
+}
