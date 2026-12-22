@@ -58,6 +58,31 @@ for (const [t, list] of Object.entries(terrainAllows)) {
 ok(Object.keys(BD.buildings).sort().join() === Object.keys(EM.buildings).sort().join(), 'buildings.json = enums.buildings');
 ok(Object.keys(BD.buildings).length === 11, '11 buildings');
 for (const t of Object.keys(EM.terrains)) ok(Object.values(BD.buildings).some((b) => b.byTerrain && t in b.byTerrain), `terrain ${t} has a building`);
+// 六角格外观（D21 §1.3）
+const MT = T('map_tiles.json');
+const cubeOf = ([c, r]) => { const x = c - (r - (r & 1)) / 2; return [x, -x - r, r]; };
+const hd = (a, b) => { const p = cubeOf(a), q = cubeOf(b); return Math.max(...p.map((v, i) => Math.abs(v - q[i]))); };
+const allPts = [...MP.sites, ...MP.waypoints];
+const hexs = Object.fromEntries(allPts.map((p) => [p.id, [p.hex.col, p.hex.row]]));
+ok(MT.tiles.length === MT.cols * MT.rows && MT.tiles.every((t, i) => t.col === i % MT.cols && t.row === Math.floor(i / MT.cols)), 'tiles cover the grid in order');
+ok(MT.tiles.every((t) => t.kind in EM.tileKinds && (t.site === null || t.site in sites)), 'tile kinds and sites valid');
+const tileAt = ([c, r]) => MT.tiles[r * MT.cols + c];
+for (let i = 0; i < allPts.length; i++) for (let j = i + 1; j < allPts.length; j++) ok(hd(hexs[allPts[i].id], hexs[allPts[j].id]) >= 2, `${allPts[i].id}-${allPts[j].id} at least 2 hexes apart`);
+for (const n of MP.sites) {
+  ok(tileAt(hexs[n.id]).site === n.id, `${n.id} owns its own tile`);
+  ok((tileAt(hexs[n.id]).kind === 'city') === (n.kind === 'city'), `${n.id} tile kind`);
+  ok(MT.tiles.filter((t) => t.site === n.id).length >= 3, `${n.id} has at least 3 tiles`);
+  if (n.terrain === 'river') ok(MT.tiles.some((t) => t.kind === 'water' && hd([t.col, t.row], hexs[n.id]) === 1), `${n.id} river site touches water`);
+}
+const edgeSet = new Set(allPts.flatMap((p) => p.adjacent.map((a) => [p.id, a].sort().join('-'))));
+ok(MT.roads.length === edgeSet.size && MT.roads.every((r) => edgeSet.has([r.from, r.to].sort().join('-'))), 'one road per adjacency');
+const centerKeys = new Set(Object.values(hexs).map(String));
+for (const r of MT.roads) {
+  ok(String(r.tiles[0]) === String(hexs[r.from]) && String(r.tiles.at(-1)) === String(hexs[r.to]), `road ${r.from}-${r.to} endpoints`);
+  ok(r.tiles.every((t, i) => i === 0 || hd(t, r.tiles[i - 1]) === 1), `road ${r.from}-${r.to} contiguous`);
+  ok(r.tiles.slice(1, -1).every((t) => !centerKeys.has(String(t))), `road ${r.from}-${r.to} avoids other points`);
+}
+ok(Object.keys(EM.commands).join() === 'attack,hold' && !('controlModes' in EM), 'only attack and hold commands');
 const affixIds = new Set(AF.affixes.map((a) => a.id));
 for (const u of UQ.uniques) {
   ok(u.weaponType in WP.types && u.weaponType !== 'fist', `${u.id} weaponType`);
@@ -344,12 +369,12 @@ eq('A27', damage(U(), U()) * K['fatigue.atk_mult'], 8.5);
 eq('B15a', initMorale(60, 1, false) + K['fatigue.morale_penalty'], 55); eq('B15b', initMorale(60, 1, false), 70);
 // 游寇
 const raidAt = (turn) => turn % K['enemy.raid_every'] === 0;
-ok(!raidAt(3) && raidAt(4) && raidAt(8) && K['enemy.raid_count_stage1'] === 1, 'E14 raid turns');
+ok(!raidAt(4) && raidAt(6) && raidAt(12) && K['enemy.raid_count_stage1'] === 1, 'E14 raid turns');
 const RD1 = EN.templates[EN.raidByStage[1]], RD2 = EN.templates[EN.raidByStage[2]];
 ok(EN.raidByStage[1] === 'G_RAID_S1' && EN.raidByStage[2] === 'G_RAID_S2' && RD1 && RD2, 'raid templates exist');
 ok(!RD1.named && !RD2.named, 'raiders have no named leader');
 ok(MP.sites.every((n) => !Object.values(EN.raidByStage).includes(n.garrison)), 'raid templates not used as initial garrison');
-eq('E20', RD1.total + growth(8), 6);
+eq('E20', RD1.total + growth(10), 7);
 ok(RD1.rows[0].weapon === 'ring_sword' && RD1.rows[0].tier === 1 && RD1.rows[0].armor === 'none', 'E20 growth unit');
 const any = () => true;
 const spawnDist = (stage, target) => MP.raidSpawnsByStage[stage].map((r) => [r, route(r, target, any).length - 1]);

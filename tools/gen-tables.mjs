@@ -41,8 +41,8 @@ write('enums.json', {
   slots: { weapon: { name: '主武器' }, armor: { name: '甲胄' } },
   moraleStates: { high: '高昂', normal: '正常', shaken: '动摇', routed: '溃逃' },
   injuries: { 0: '正常', 1: '微伤', 2: '轻伤', 3: '重伤' },
-  controlModes: { possess: '亲自操控', command: '只指挥' },
-  commands: { attack: '进攻', follow: '跟随', hold: '坚守' },
+  commands: { attack: '进攻', hold: '坚守' },
+  tileKinds: { plain: '平原', forest: '林地', hill: '山岭', water: '河水', pass: '荒隘', city: '城邑格' },
 });
 
 // ---------- constants.json（D42 中所有单值键）----------
@@ -72,8 +72,7 @@ write('constants.json', {
   'battle.front_half_angle': 60, 'battle.rear_half_angle': 60,
   'unit.radius.infantry': 0.4, 'unit.radius.cavalry': 0.7,
   'deploy.column_size': 8, 'deploy.spacing': 1.5, 'deploy.first_column_x': 14, 'deploy.column_gap': 2.0,
-  'input.snap_radius': 1.0, 'input.ranged_snap': 3.0,
-  'follow.engage_radius': 6, 'follow.keep_radius': 4, 'follow.archer_keep_radius': 6,
+  'input.snap_radius': 1.0,
   'hold.columns': 5, 'hold.spacing': 1.5, 'hold.arrive_eps': 0.3,
   'ai.defender_aggro_radius': 15,
   'post.survive_base': 0.35, 'post.survive_per_vitality': 0.006, 'post.survive_max': 0.95, 'post.survive_heavy_mult': 0.5,
@@ -89,7 +88,7 @@ write('constants.json', {
   'smelt.iron_return': 0.5,
   'unique.minghong_heal_pct': 0.2, 'unique.wuhao_morale': -4,
   'enemy.attr_default': 45, 'enemy.attr_named': 60, 'enemy.growth_every': 4, 'enemy.growth_cap': 4,
-  'enemy.raid_every': 4, 'enemy.raid_count_stage1': 1, 'enemy.raid_count_stage2': 2,
+  'enemy.raid_every': 6, 'enemy.raid_count_stage1': 1, 'enemy.raid_count_stage2': 1,
   'fatigue.steps_per_level': 5, 'fatigue.max': 3, 'fatigue.morale_penalty': -15, 'fatigue.atk_mult': 0.85,
   'wall.militia_per_level': 2, 'infirmary.heal_per_level': 1, 'build.demolish_refund_div': 3,
 });
@@ -233,7 +232,7 @@ const S = (id, name, kind, terrain, level, owner, garrison, buildings, region, a
   ({ id, name, kind, terrain, level, owner, garrison, buildings, region, adjacent: adjacent.split(' '), pos: { x, y } });
 const WP = (id, name, raidSpawn, region, adjacent, x, y) =>
   ({ id, name, raidSpawn, region, adjacent: adjacent.split(' '), pos: { x, y } });
-write('map.json', {
+const MAP = {
   _source: 'D21 §1、§10。sites 是据点，waypoints 是节点（raidSpawn 为游寇出没点）；pos 为 100×100 画布坐标，y 向上；进入第二阶段前不能进入 region 2；buildings 是初始建筑，按槽位顺序',
   sites: [
     S('S01', '临山寨', 'city', null, 1, 'player', null, [{ building: 'forge', level: 1 }], 1, 'S02 S03 W02', 6, 50),
@@ -294,6 +293,94 @@ write('map.json', {
     S27: { uniques: ['wuhao'] },
     S30: { victory: true },
   },
+};
+
+// ---------- map_tiles.json（D21 §1.3）：六角格外观，由 MAP 的坐标推算，不影响规则 ----------
+// odd-r 偏移坐标：尖角朝上，奇数行右移半格，第 0 行在最上方
+const COLS = 40, ROWS = 26;
+const POINTS = [...MAP.sites, ...MAP.waypoints];
+const key = (c, r) => `${c},${r}`;
+const cube = ([c, r]) => { const x = c - (r - (r & 1)) / 2; return [x, -x - r, r]; };
+const hexDist = (a, b) => { const p = cube(a), q = cube(b); return Math.max(...p.map((v, i) => Math.abs(v - q[i]))); };
+const neighbors = ([c, r]) => (r & 1
+  ? [[c + 1, r], [c + 1, r - 1], [c, r - 1], [c - 1, r], [c, r + 1], [c + 1, r + 1]]
+  : [[c + 1, r], [c, r - 1], [c - 1, r - 1], [c - 1, r], [c - 1, r + 1], [c, r + 1]])
+  .filter(([x, y]) => x >= 0 && x < COLS && y >= 0 && y < ROWS);
+// 每个点落在离坐标最近、且与已放置的点至少隔 1 格的格子上
+const hexOf = {};
+for (const p of POINTS) {
+  const c0 = 2 + (p.pos.x / 100) * (COLS - 5), r0 = 2 + ((100 - p.pos.y) / 100) * (ROWS - 5);
+  let best = null, bestScore = Infinity;
+  for (let r = 1; r < ROWS - 1; r++) for (let c = 1; c < COLS - 1; c++) {
+    if (Object.values(hexOf).some((h) => hexDist(h, [c, r]) < 2)) continue;
+    const score = (c + (r & 1) / 2 - c0) ** 2 + ((r - r0) * 0.866) ** 2;
+    if (score < bestScore - 1e-9) { bestScore = score; best = [c, r]; }
+  }
+  hexOf[p.id] = best;
+  p.hex = { col: best[0], row: best[1] };
+}
+write('map.json', MAP);
+// 辖地：距离 ≤ 1 的格子，平手归编号小的
+const siteOf = {};
+for (const s of MAP.sites) for (const h of [hexOf[s.id], ...neighbors(hexOf[s.id])]) {
+  const k = key(...h);
+  const cur = siteOf[k];
+  if (!cur || hexDist(h, hexOf[s.id]) < hexDist(h, hexOf[cur])) siteOf[k] = s.id;
+}
+// 外观地形：两条河（经过河津地块旁边）、辖地按乡野地形、其余用固定的伪随机噪声
+const noise = (c, r, k) => { let h = (c * 374761393 + r * 668265263 + k * 982451653) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+const smooth = (c, r, k) => { const n = neighbors([c, r]); return (noise(c, r, k) * 2 + n.reduce((a, [x, y]) => a + noise(x, y, k), 0)) / (n.length + 2); };
+const centers = new Set(Object.values(hexOf).map((h) => key(...h)));
+const walk = (from, to, cost) => { // Dijkstra，平手取先入队的，结果固定
+  const dist = { [key(...from)]: 0 }, prev = {}, open = [[0, 0, from]]; let n = 0;
+  while (open.length) {
+    open.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    const [d, , cur] = open.shift();
+    if (key(...cur) === key(...to)) break;
+    if (d > dist[key(...cur)]) continue;
+    for (const nb of neighbors(cur)) {
+      const nd = d + cost(nb);
+      if (nd < (dist[key(...nb)] ?? Infinity) - 1e-9) { dist[key(...nb)] = nd; prev[key(...nb)] = cur; open.push([nd, ++n, nb]); }
+    }
+  }
+  const path = [to];
+  while (key(...path[0]) !== key(...from)) path.unshift(prev[key(...path[0])]);
+  return path;
+};
+const water = new Set();
+const riverCost = (h) => (centers.has(key(...h)) ? 500 : 1) + noise(...h, 7) * 1.5;
+const beside = (id) => neighbors(hexOf[id]).filter((h) => !centers.has(key(...h)));
+const RIVERS = [[[0, 8], beside('S05')[3] ?? beside('S05')[0], [11, 0]], [[20, 0], beside('S14')[2], beside('S18')[0], beside('S19')[4] ?? beside('S19')[0], beside('S26')[4] ?? beside('S26')[0], [39, 19]]];
+for (const pts of RIVERS) for (let i = 1; i < pts.length; i++) for (const h of walk(pts[i - 1], pts[i], riverCost)) if (!centers.has(key(...h))) water.add(key(...h));
+const siteById = Object.fromEntries(MAP.sites.map((s) => [s.id, s]));
+// 道路：每对相邻的点一条，尽量短，不穿过其他点，少走水
+const roads = [];
+const used = new Set();
+for (const p of POINTS) for (const a of p.adjacent) {
+  if (roads.some((x) => x.from === a && x.to === p.id)) continue;
+  const path = walk(hexOf[p.id], hexOf[a], (h) => {
+    const k = key(...h);
+    if (centers.has(k) && k !== key(...hexOf[a])) return 1000;
+    return 1 + (water.has(k) ? 1.2 : 0) + (used.has(k) ? 0.35 : 0);
+  });
+  path.slice(1, -1).forEach((h) => used.add(key(...h)));
+  roads.push({ from: p.id, to: a, tiles: path });
+}
+const TILES = [];
+for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
+  const k = key(c, r), site = siteOf[k] ?? null, s = site && siteById[site];
+  let t;
+  if (water.has(k)) t = 'water';
+  else if (s?.kind === 'city' && centers.has(k)) t = 'city';
+  else if (s?.kind === 'rural') t = s.terrain === 'river' ? 'plain' : s.terrain;
+  else if (s) t = 'plain';
+  else { const f = smooth(c, r, 1), h = smooth(c, r, 2); t = h > 0.6 ? 'hill' : f > 0.57 ? 'forest' : h < 0.36 ? 'pass' : 'plain'; }
+  const near = POINTS.reduce((b, p) => (hexDist(hexOf[p.id], [c, r]) < hexDist(hexOf[b.id], [c, r]) ? p : b));
+  TILES.push({ col: c, row: r, kind: t, site, region: near.region });
+}
+write('map_tiles.json', {
+  _source: 'D21 §1.3。六角格外观，odd-r 偏移坐标，不影响规则。tiles 按行排列；site 为所属辖地的据点；region 供第一阶段压暗区域 2；roads 的 tiles 从 from 到 to 逐格相邻',
+  layout: 'odd-r', cols: COLS, rows: ROWS, tiles: TILES, roads,
 });
 
 // ---------- enemy_templates.json（D21 §11）----------

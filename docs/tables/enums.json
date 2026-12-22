@@ -113,13 +113,16 @@
     "2": "轻伤",
     "3": "重伤"
   },
-  "controlModes": {
-    "possess": "亲自操控",
-    "command": "只指挥"
-  },
   "commands": {
     "attack": "进攻",
-    "follow": "跟随",
     "hold": "坚守"
+  },
+  "tileKinds": {
+    "plain": "平原",
+    "forest": "林地",
+    "hill": "山岭",
+    "water": "河水",
+    "pass": "荒隘",
+    "city": "城邑格"
   }
 }

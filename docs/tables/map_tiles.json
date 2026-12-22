@@ -1,0 +1,8762 @@
+{
+  "_source": "D21 §1.3。六角格外观，odd-r 偏移坐标，不影响规则。tiles 按行排列；site 为所属辖地的据点；region 供第一阶段压暗区域 2；roads 的 tiles 从 from 到 to 逐格相邻",
+  "layout": "odd-r",
+  "cols": 40,
+  "rows": 26,
+  "tiles": [
+    {
+      "col": 0,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 0,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 0,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 0,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 0,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 0,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 0,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 0,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 0,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 0,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 1,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 1,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 19,
+      "row": 1,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 1,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 1,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 1,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 1,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 1,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 1,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 1,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 1,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 1,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 1,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 1,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 2,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 2,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 2,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 2,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 2,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 2,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 2,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 2,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 2,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 2,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 2,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 2,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 2,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 2,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 3,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 3,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 3,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 3,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 3,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 3,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 19,
+      "row": 3,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 3,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 3,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 3,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 3,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 3,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 3,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 3,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 3,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 3,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 3,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 3,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 4,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 4,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 4,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 4,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "kind": "water",
+      "site": "S05",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "kind": "plain",
+      "site": "S05",
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 4,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 4,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 4,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 4,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 4,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 4,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 4,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 4,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 4,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 4,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 4,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 4,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 4,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 5,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 5,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 5,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 5,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 5,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 5,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "kind": "water",
+      "site": "S05",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "kind": "plain",
+      "site": "S05",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "kind": "plain",
+      "site": "S05",
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 5,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 5,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 5,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 5,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 5,
+      "kind": "plain",
+      "site": "S08",
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 5,
+      "kind": "plain",
+      "site": "S08",
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 5,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 5,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 5,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 5,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 5,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 5,
+      "kind": "hill",
+      "site": "S16",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 5,
+      "kind": "hill",
+      "site": "S16",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 5,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 5,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 5,
+      "kind": "plain",
+      "site": "S17",
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 5,
+      "kind": "plain",
+      "site": "S17",
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 5,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 5,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 5,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 5,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 6,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 6,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 6,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 6,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 6,
+      "kind": "plain",
+      "site": "S05",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 6,
+      "kind": "plain",
+      "site": "S05",
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 6,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 6,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 6,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 6,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 6,
+      "kind": "plain",
+      "site": "S08",
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 6,
+      "kind": "plain",
+      "site": "S08",
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 6,
+      "kind": "plain",
+      "site": "S08",
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 6,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 6,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 20,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 6,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 6,
+      "kind": "hill",
+      "site": "S16",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 6,
+      "kind": "hill",
+      "site": "S16",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 6,
+      "kind": "hill",
+      "site": "S16",
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 6,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 6,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 6,
+      "kind": "plain",
+      "site": "S17",
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 6,
+      "kind": "city",
+      "site": "S17",
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 6,
+      "kind": "plain",
+      "site": "S17",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 6,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 6,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 6,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 6,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 6,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 7,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 7,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 7,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 7,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 7,
+      "kind": "plain",
+      "site": "S08",
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 7,
+      "kind": "plain",
+      "site": "S08",
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 7,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 7,
+      "kind": "hill",
+      "site": "S16",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 7,
+      "kind": "hill",
+      "site": "S16",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 7,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 7,
+      "kind": "plain",
+      "site": "S15",
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 7,
+      "kind": "plain",
+      "site": "S15",
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 7,
+      "kind": "plain",
+      "site": "S17",
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 7,
+      "kind": "plain",
+      "site": "S17",
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 7,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 7,
+      "kind": "hill",
+      "site": "S25",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 7,
+      "kind": "hill",
+      "site": "S25",
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 7,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 7,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 7,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 7,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 8,
+      "kind": "water",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 8,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 8,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 8,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 8,
+      "kind": "hill",
+      "site": "S06",
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 8,
+      "kind": "hill",
+      "site": "S06",
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 8,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 8,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 8,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 8,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 8,
+      "kind": "plain",
+      "site": "S15",
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 8,
+      "kind": "plain",
+      "site": "S15",
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 8,
+      "kind": "plain",
+      "site": "S15",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 8,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 8,
+      "kind": "hill",
+      "site": "S25",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 8,
+      "kind": "hill",
+      "site": "S25",
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 8,
+      "kind": "hill",
+      "site": "S25",
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 8,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 8,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 8,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 9,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 9,
+      "kind": "plain",
+      "site": "S02",
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 9,
+      "kind": "plain",
+      "site": "S02",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 9,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 9,
+      "kind": "hill",
+      "site": "S06",
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 9,
+      "kind": "hill",
+      "site": "S06",
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 9,
+      "kind": "hill",
+      "site": "S06",
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 9,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 9,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 9,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 9,
+      "kind": "water",
+      "site": "S14",
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 9,
+      "kind": "plain",
+      "site": "S14",
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 9,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 9,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 9,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 9,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 9,
+      "kind": "plain",
+      "site": "S15",
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 9,
+      "kind": "plain",
+      "site": "S15",
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 9,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 9,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 9,
+      "kind": "hill",
+      "site": "S25",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 9,
+      "kind": "hill",
+      "site": "S25",
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 9,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 10,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 10,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 10,
+      "kind": "plain",
+      "site": "S02",
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 10,
+      "kind": "plain",
+      "site": "S02",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 10,
+      "kind": "plain",
+      "site": "S02",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 10,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 10,
+      "kind": "hill",
+      "site": "S06",
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 10,
+      "kind": "hill",
+      "site": "S06",
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 10,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 10,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 10,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 10,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 10,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 10,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 20,
+      "row": 10,
+      "kind": "water",
+      "site": "S14",
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 10,
+      "kind": "plain",
+      "site": "S14",
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 10,
+      "kind": "plain",
+      "site": "S14",
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 10,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 10,
+      "kind": "forest",
+      "site": "S28",
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 10,
+      "kind": "forest",
+      "site": "S28",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 10,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 10,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 10,
+      "kind": "plain",
+      "site": "S27",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 10,
+      "kind": "plain",
+      "site": "S27",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 10,
+      "kind": "plain",
+      "site": "S30",
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 10,
+      "kind": "plain",
+      "site": "S30",
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 10,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 10,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 11,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 11,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 11,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 11,
+      "kind": "plain",
+      "site": "S01",
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 11,
+      "kind": "plain",
+      "site": "S01",
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 11,
+      "kind": "plain",
+      "site": "S02",
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 11,
+      "kind": "plain",
+      "site": "S02",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 11,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 11,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 11,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 11,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 11,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 11,
+      "kind": "plain",
+      "site": "S09",
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 11,
+      "kind": "plain",
+      "site": "S09",
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 11,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 11,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 11,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 11,
+      "kind": "plain",
+      "site": "S10",
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 11,
+      "kind": "plain",
+      "site": "S10",
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 11,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 11,
+      "kind": "water",
+      "site": "S14",
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 11,
+      "kind": "plain",
+      "site": "S14",
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 11,
+      "kind": "plain",
+      "site": "S13",
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 11,
+      "kind": "plain",
+      "site": "S13",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 11,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 11,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 11,
+      "kind": "forest",
+      "site": "S28",
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 11,
+      "kind": "forest",
+      "site": "S28",
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 11,
+      "kind": "forest",
+      "site": "S28",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 11,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 11,
+      "kind": "plain",
+      "site": "S27",
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 11,
+      "kind": "plain",
+      "site": "S27",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 11,
+      "kind": "plain",
+      "site": "S27",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 11,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 11,
+      "kind": "plain",
+      "site": "S30",
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 11,
+      "kind": "city",
+      "site": "S30",
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 11,
+      "kind": "plain",
+      "site": "S30",
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 11,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 11,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 11,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 12,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 12,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 12,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 12,
+      "kind": "plain",
+      "site": "S01",
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 12,
+      "kind": "city",
+      "site": "S01",
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 12,
+      "kind": "plain",
+      "site": "S01",
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 12,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 12,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 12,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 12,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 12,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 12,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 12,
+      "kind": "plain",
+      "site": "S09",
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 12,
+      "kind": "plain",
+      "site": "S09",
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 12,
+      "kind": "plain",
+      "site": "S09",
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 12,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 12,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 12,
+      "kind": "plain",
+      "site": "S10",
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 12,
+      "kind": "city",
+      "site": "S10",
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 12,
+      "kind": "plain",
+      "site": "S10",
+      "region": 1
+    },
+    {
+      "col": 20,
+      "row": 12,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 12,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 12,
+      "kind": "plain",
+      "site": "S13",
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 12,
+      "kind": "city",
+      "site": "S13",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 12,
+      "kind": "plain",
+      "site": "S13",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 12,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 12,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 12,
+      "kind": "forest",
+      "site": "S28",
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 12,
+      "kind": "forest",
+      "site": "S28",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 12,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 12,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 12,
+      "kind": "plain",
+      "site": "S27",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 12,
+      "kind": "plain",
+      "site": "S27",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 12,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 12,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 12,
+      "kind": "plain",
+      "site": "S30",
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 12,
+      "kind": "plain",
+      "site": "S30",
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 12,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 12,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 12,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 13,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 13,
+      "kind": "plain",
+      "site": "S01",
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 13,
+      "kind": "plain",
+      "site": "S01",
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 13,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 13,
+      "kind": "plain",
+      "site": "S09",
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 13,
+      "kind": "plain",
+      "site": "S09",
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 13,
+      "kind": "plain",
+      "site": "S10",
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 13,
+      "kind": "plain",
+      "site": "S10",
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 13,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 13,
+      "kind": "plain",
+      "site": "S13",
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 13,
+      "kind": "plain",
+      "site": "S13",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 13,
+      "kind": "plain",
+      "site": "S19",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 13,
+      "kind": "plain",
+      "site": "S19",
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 13,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 13,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 13,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 13,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 13,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 13,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 13,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 13,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 14,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 14,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 14,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 14,
+      "kind": "hill",
+      "site": "S03",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 14,
+      "kind": "hill",
+      "site": "S03",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 14,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 14,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 14,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 14,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 14,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 20,
+      "row": 14,
+      "kind": "forest",
+      "site": "S18",
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 14,
+      "kind": "water",
+      "site": "S18",
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 14,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 14,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 14,
+      "kind": "plain",
+      "site": "S19",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 14,
+      "kind": "plain",
+      "site": "S19",
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 14,
+      "kind": "plain",
+      "site": "S19",
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 14,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 14,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 14,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 14,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 14,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 14,
+      "kind": "plain",
+      "site": "S26",
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 14,
+      "kind": "plain",
+      "site": "S26",
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 14,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 14,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 14,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 14,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 14,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 15,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 15,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 15,
+      "kind": "hill",
+      "site": "S03",
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 15,
+      "kind": "hill",
+      "site": "S03",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 15,
+      "kind": "hill",
+      "site": "S03",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 15,
+      "kind": "forest",
+      "site": "S07",
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 15,
+      "kind": "forest",
+      "site": "S07",
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 15,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 15,
+      "kind": "hill",
+      "site": "S12",
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 15,
+      "kind": "hill",
+      "site": "S12",
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 15,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 19,
+      "row": 15,
+      "kind": "forest",
+      "site": "S18",
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 15,
+      "kind": "forest",
+      "site": "S18",
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 15,
+      "kind": "water",
+      "site": "S18",
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 15,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 15,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 15,
+      "kind": "water",
+      "site": "S19",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 15,
+      "kind": "water",
+      "site": "S19",
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 15,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 15,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 15,
+      "kind": "water",
+      "site": "S22",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 15,
+      "kind": "water",
+      "site": "S22",
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 15,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 15,
+      "kind": "plain",
+      "site": "S26",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 15,
+      "kind": "plain",
+      "site": "S26",
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 15,
+      "kind": "plain",
+      "site": "S26",
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 15,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 15,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 15,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 15,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 15,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 16,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 16,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 16,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 16,
+      "kind": "hill",
+      "site": "S03",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 16,
+      "kind": "hill",
+      "site": "S03",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 16,
+      "kind": "forest",
+      "site": "S07",
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 16,
+      "kind": "forest",
+      "site": "S07",
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 16,
+      "kind": "forest",
+      "site": "S07",
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 16,
+      "kind": "hill",
+      "site": "S12",
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 16,
+      "kind": "hill",
+      "site": "S12",
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 16,
+      "kind": "hill",
+      "site": "S12",
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 16,
+      "kind": "forest",
+      "site": "S18",
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 16,
+      "kind": "forest",
+      "site": "S18",
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 16,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 16,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 16,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 16,
+      "kind": "hill",
+      "site": "S22",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 16,
+      "kind": "hill",
+      "site": "S22",
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 16,
+      "kind": "water",
+      "site": "S22",
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 16,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 16,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 16,
+      "kind": "water",
+      "site": "S26",
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 16,
+      "kind": "water",
+      "site": "S26",
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 16,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 16,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 16,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 16,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 16,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 17,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 17,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 17,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 17,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 17,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 17,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 17,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 17,
+      "kind": "forest",
+      "site": "S07",
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 17,
+      "kind": "forest",
+      "site": "S07",
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 17,
+      "kind": "hill",
+      "site": "S12",
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 17,
+      "kind": "hill",
+      "site": "S12",
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 17,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 17,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 17,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 17,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 17,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 17,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 17,
+      "kind": "hill",
+      "site": "S22",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 17,
+      "kind": "hill",
+      "site": "S22",
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 17,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 17,
+      "kind": "plain",
+      "site": "S24",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 17,
+      "kind": "plain",
+      "site": "S24",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 17,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 17,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 17,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 17,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 17,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 17,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 18,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 18,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 18,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 18,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 18,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 18,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 18,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 18,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 18,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 18,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 18,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 18,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 18,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 18,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 18,
+      "kind": "plain",
+      "site": "S20",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 18,
+      "kind": "plain",
+      "site": "S20",
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 18,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 18,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 18,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 18,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 18,
+      "kind": "plain",
+      "site": "S24",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 18,
+      "kind": "city",
+      "site": "S24",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 18,
+      "kind": "plain",
+      "site": "S24",
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 18,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 18,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 18,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 18,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 18,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 18,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 19,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 19,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 19,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 19,
+      "kind": "forest",
+      "site": "S04",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 19,
+      "kind": "forest",
+      "site": "S04",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 19,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 19,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 19,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 19,
+      "kind": "pass",
+      "site": "S11",
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 19,
+      "kind": "pass",
+      "site": "S11",
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 19,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 19,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 19,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 19,
+      "kind": "plain",
+      "site": "S20",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 19,
+      "kind": "city",
+      "site": "S20",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 19,
+      "kind": "plain",
+      "site": "S20",
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 19,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 19,
+      "kind": "plain",
+      "site": "S21",
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 19,
+      "kind": "plain",
+      "site": "S21",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 19,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 19,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 19,
+      "kind": "plain",
+      "site": "S24",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 19,
+      "kind": "plain",
+      "site": "S24",
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 19,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 19,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 19,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 19,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 19,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 19,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 19,
+      "kind": "water",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 20,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 20,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 20,
+      "kind": "forest",
+      "site": "S04",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 20,
+      "kind": "forest",
+      "site": "S04",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 20,
+      "kind": "forest",
+      "site": "S04",
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 20,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 20,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 20,
+      "kind": "pass",
+      "site": "S11",
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 20,
+      "kind": "pass",
+      "site": "S11",
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 20,
+      "kind": "pass",
+      "site": "S11",
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 20,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 20,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 20,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 20,
+      "row": 20,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 20,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 20,
+      "kind": "pass",
+      "site": "S23",
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 20,
+      "kind": "pass",
+      "site": "S23",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 20,
+      "kind": "plain",
+      "site": "S20",
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 20,
+      "kind": "plain",
+      "site": "S20",
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 20,
+      "kind": "plain",
+      "site": "S21",
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 20,
+      "kind": "plain",
+      "site": "S21",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 20,
+      "kind": "plain",
+      "site": "S21",
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 20,
+      "kind": "forest",
+      "site": "S29",
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 20,
+      "kind": "forest",
+      "site": "S29",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 20,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 20,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 20,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 20,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 20,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 21,
+      "kind": "forest",
+      "site": "S04",
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 21,
+      "kind": "forest",
+      "site": "S04",
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 21,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 21,
+      "kind": "pass",
+      "site": "S11",
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 21,
+      "kind": "pass",
+      "site": "S11",
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 21,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 21,
+      "kind": "pass",
+      "site": "S23",
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 21,
+      "kind": "pass",
+      "site": "S23",
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 21,
+      "kind": "pass",
+      "site": "S23",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 21,
+      "kind": "plain",
+      "site": "S21",
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 21,
+      "kind": "plain",
+      "site": "S21",
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 21,
+      "kind": "forest",
+      "site": "S29",
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 21,
+      "kind": "forest",
+      "site": "S29",
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 21,
+      "kind": "forest",
+      "site": "S29",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 21,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 21,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 21,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 21,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 22,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 22,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 22,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 22,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 22,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 22,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 22,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 22,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 22,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 22,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 19,
+      "row": 22,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 22,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 22,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 22,
+      "kind": "pass",
+      "site": "S23",
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 22,
+      "kind": "pass",
+      "site": "S23",
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 22,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 22,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 22,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 22,
+      "kind": "forest",
+      "site": "S29",
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 22,
+      "kind": "forest",
+      "site": "S29",
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 22,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 22,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 23,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 23,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 23,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 23,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 23,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 23,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 19,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 23,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 23,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 23,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 23,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 23,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 23,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 23,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 23,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 24,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 24,
+      "kind": "pass",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 19,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 24,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 24,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 24,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 0,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 1,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 2,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 3,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 4,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 5,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 6,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 7,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 8,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 9,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 10,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 11,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 12,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 13,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 14,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 15,
+      "row": 25,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 16,
+      "row": 25,
+      "kind": "forest",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 17,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 1
+    },
+    {
+      "col": 18,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 19,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 20,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 21,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 22,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 23,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 24,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 25,
+      "row": 25,
+      "kind": "pass",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 26,
+      "row": 25,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 27,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 28,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 29,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 30,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 31,
+      "row": 25,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 32,
+      "row": 25,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 33,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 34,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 35,
+      "row": 25,
+      "kind": "plain",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 36,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 37,
+      "row": 25,
+      "kind": "hill",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 38,
+      "row": 25,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    },
+    {
+      "col": 39,
+      "row": 25,
+      "kind": "forest",
+      "site": null,
+      "region": 2
+    }
+  ],
+  "roads": [
+    {
+      "from": "S01",
+      "to": "S02",
+      "tiles": [
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    {
+      "from": "S01",
+      "to": "S03",
+      "tiles": [
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          15
+        ]
+      ]
+    },
+    {
+      "from": "S01",
+      "to": "W02",
+      "tiles": [
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "from": "S02",
+      "to": "S05",
+      "tiles": [
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ]
+    },
+    {
+      "from": "S02",
+      "to": "W02",
+      "tiles": [
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "from": "S03",
+      "to": "S04",
+      "tiles": [
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          6,
+          19
+        ],
+        [
+          7,
+          20
+        ]
+      ]
+    },
+    {
+      "from": "S03",
+      "to": "W02",
+      "tiles": [
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "from": "S04",
+      "to": "W04",
+      "tiles": [
+        [
+          7,
+          20
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          11,
+          20
+        ]
+      ]
+    },
+    {
+      "from": "S05",
+      "to": "W01",
+      "tiles": [
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "from": "S05",
+      "to": "W03",
+      "tiles": [
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          5
+        ]
+      ]
+    },
+    {
+      "from": "S06",
+      "to": "W02",
+      "tiles": [
+        [
+          11,
+          9
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "from": "S06",
+      "to": "W03",
+      "tiles": [
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          11,
+          5
+        ]
+      ]
+    },
+    {
+      "from": "S06",
+      "to": "W05",
+      "tiles": [
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          16,
+          10
+        ]
+      ]
+    },
+    {
+      "from": "S07",
+      "to": "S12",
+      "tiles": [
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ]
+    },
+    {
+      "from": "S07",
+      "to": "W02",
+      "tiles": [
+        [
+          11,
+          16
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "from": "S07",
+      "to": "W04",
+      "tiles": [
+        [
+          11,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          10,
+          19
+        ],
+        [
+          11,
+          20
+        ]
+      ]
+    },
+    {
+      "from": "S08",
+      "to": "W03",
+      "tiles": [
+        [
+          15,
+          6
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          11,
+          5
+        ]
+      ]
+    },
+    {
+      "from": "S08",
+      "to": "W05",
+      "tiles": [
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          16,
+          10
+        ]
+      ]
+    },
+    {
+      "from": "S09",
+      "to": "S12",
+      "tiles": [
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          16
+        ]
+      ]
+    },
+    {
+      "from": "S09",
+      "to": "W02",
+      "tiles": [
+        [
+          13,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "from": "S09",
+      "to": "W05",
+      "tiles": [
+        [
+          13,
+          12
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          10
+        ]
+      ]
+    },
+    {
+      "from": "S10",
+      "to": "S12",
+      "tiles": [
+        [
+          18,
+          12
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          16,
+          16
+        ]
+      ]
+    },
+    {
+      "from": "S10",
+      "to": "W05",
+      "tiles": [
+        [
+          18,
+          12
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          16,
+          10
+        ]
+      ]
+    },
+    {
+      "from": "S10",
+      "to": "W06",
+      "tiles": [
+        [
+          18,
+          12
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          12
+        ]
+      ]
+    },
+    {
+      "from": "S11",
+      "to": "S12",
+      "tiles": [
+        [
+          15,
+          20
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          16,
+          16
+        ]
+      ]
+    },
+    {
+      "from": "S11",
+      "to": "W04",
+      "tiles": [
+        [
+          15,
+          20
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          13,
+          20
+        ],
+        [
+          12,
+          20
+        ],
+        [
+          11,
+          20
+        ]
+      ]
+    },
+    {
+      "from": "S13",
+      "to": "S14",
+      "tiles": [
+        [
+          23,
+          12
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          21,
+          10
+        ]
+      ]
+    },
+    {
+      "from": "S13",
+      "to": "S18",
+      "tiles": [
+        [
+          23,
+          12
+        ],
+        [
+          22,
+          12
+        ],
+        [
+          21,
+          13
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          20,
+          15
+        ]
+      ]
+    },
+    {
+      "from": "S13",
+      "to": "S19",
+      "tiles": [
+        [
+          23,
+          12
+        ],
+        [
+          24,
+          12
+        ],
+        [
+          24,
+          13
+        ],
+        [
+          25,
+          14
+        ]
+      ]
+    },
+    {
+      "from": "S13",
+      "to": "W07",
+      "tiles": [
+        [
+          23,
+          12
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          24,
+          10
+        ],
+        [
+          24,
+          9
+        ]
+      ]
+    },
+    {
+      "from": "S14",
+      "to": "W06",
+      "tiles": [
+        [
+          21,
+          10
+        ],
+        [
+          20,
+          11
+        ],
+        [
+          20,
+          12
+        ]
+      ]
+    },
+    {
+      "from": "S15",
+      "to": "S17",
+      "tiles": [
+        [
+          27,
+          8
+        ],
+        [
+          28,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          29,
+          7
+        ],
+        [
+          30,
+          6
+        ]
+      ]
+    },
+    {
+      "from": "S15",
+      "to": "W07",
+      "tiles": [
+        [
+          27,
+          8
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          24,
+          9
+        ]
+      ]
+    },
+    {
+      "from": "S16",
+      "to": "W07",
+      "tiles": [
+        [
+          24,
+          6
+        ],
+        [
+          23,
+          7
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          24,
+          9
+        ]
+      ]
+    },
+    {
+      "from": "S16",
+      "to": "W08",
+      "tiles": [
+        [
+          24,
+          6
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          26,
+          6
+        ],
+        [
+          27,
+          6
+        ],
+        [
+          27,
+          5
+        ]
+      ]
+    },
+    {
+      "from": "S16",
+      "to": "R3",
+      "tiles": [
+        [
+          24,
+          6
+        ],
+        [
+          23,
+          5
+        ],
+        [
+          23,
+          4
+        ],
+        [
+          22,
+          3
+        ]
+      ]
+    },
+    {
+      "from": "S17",
+      "to": "S25",
+      "tiles": [
+        [
+          30,
+          6
+        ],
+        [
+          31,
+          6
+        ],
+        [
+          32,
+          6
+        ],
+        [
+          32,
+          7
+        ],
+        [
+          33,
+          8
+        ]
+      ]
+    },
+    {
+      "from": "S17",
+      "to": "W08",
+      "tiles": [
+        [
+          30,
+          6
+        ],
+        [
+          29,
+          5
+        ],
+        [
+          28,
+          5
+        ],
+        [
+          27,
+          5
+        ]
+      ]
+    },
+    {
+      "from": "S18",
+      "to": "W06",
+      "tiles": [
+        [
+          20,
+          15
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          20,
+          12
+        ]
+      ]
+    },
+    {
+      "from": "S19",
+      "to": "W09",
+      "tiles": [
+        [
+          25,
+          14
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          26,
+          16
+        ],
+        [
+          26,
+          17
+        ]
+      ]
+    },
+    {
+      "from": "S20",
+      "to": "S21",
+      "tiles": [
+        [
+          24,
+          19
+        ],
+        [
+          25,
+          19
+        ],
+        [
+          26,
+          19
+        ],
+        [
+          27,
+          19
+        ],
+        [
+          28,
+          20
+        ]
+      ]
+    },
+    {
+      "from": "S20",
+      "to": "W09",
+      "tiles": [
+        [
+          24,
+          19
+        ],
+        [
+          25,
+          18
+        ],
+        [
+          26,
+          18
+        ],
+        [
+          26,
+          17
+        ]
+      ]
+    },
+    {
+      "from": "S21",
+      "to": "S23",
+      "tiles": [
+        [
+          28,
+          20
+        ],
+        [
+          27,
+          20
+        ],
+        [
+          26,
+          20
+        ],
+        [
+          25,
+          20
+        ],
+        [
+          24,
+          20
+        ],
+        [
+          23,
+          20
+        ],
+        [
+          22,
+          21
+        ]
+      ]
+    },
+    {
+      "from": "S21",
+      "to": "W10",
+      "tiles": [
+        [
+          28,
+          20
+        ],
+        [
+          29,
+          20
+        ],
+        [
+          29,
+          19
+        ]
+      ]
+    },
+    {
+      "from": "S22",
+      "to": "S24",
+      "tiles": [
+        [
+          29,
+          16
+        ],
+        [
+          29,
+          17
+        ],
+        [
+          30,
+          17
+        ],
+        [
+          31,
+          17
+        ],
+        [
+          32,
+          18
+        ]
+      ]
+    },
+    {
+      "from": "S22",
+      "to": "W09",
+      "tiles": [
+        [
+          29,
+          16
+        ],
+        [
+          28,
+          16
+        ],
+        [
+          27,
+          16
+        ],
+        [
+          26,
+          17
+        ]
+      ]
+    },
+    {
+      "from": "S23",
+      "to": "R4",
+      "tiles": [
+        [
+          22,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          21,
+          23
+        ]
+      ]
+    },
+    {
+      "from": "S24",
+      "to": "S26",
+      "tiles": [
+        [
+          32,
+          18
+        ],
+        [
+          32,
+          17
+        ],
+        [
+          33,
+          16
+        ],
+        [
+          33,
+          15
+        ]
+      ]
+    },
+    {
+      "from": "S24",
+      "to": "W10",
+      "tiles": [
+        [
+          32,
+          18
+        ],
+        [
+          31,
+          18
+        ],
+        [
+          30,
+          18
+        ],
+        [
+          29,
+          19
+        ]
+      ]
+    },
+    {
+      "from": "S25",
+      "to": "S27",
+      "tiles": [
+        [
+          33,
+          8
+        ],
+        [
+          32,
+          9
+        ],
+        [
+          32,
+          10
+        ],
+        [
+          31,
+          11
+        ]
+      ]
+    },
+    {
+      "from": "S25",
+      "to": "W11",
+      "tiles": [
+        [
+          33,
+          8
+        ],
+        [
+          34,
+          8
+        ],
+        [
+          34,
+          9
+        ]
+      ]
+    },
+    {
+      "from": "S26",
+      "to": "S27",
+      "tiles": [
+        [
+          33,
+          15
+        ],
+        [
+          33,
+          14
+        ],
+        [
+          32,
+          13
+        ],
+        [
+          32,
+          12
+        ],
+        [
+          31,
+          11
+        ]
+      ]
+    },
+    {
+      "from": "S27",
+      "to": "S28",
+      "tiles": [
+        [
+          31,
+          11
+        ],
+        [
+          30,
+          11
+        ],
+        [
+          29,
+          11
+        ],
+        [
+          28,
+          11
+        ],
+        [
+          27,
+          11
+        ]
+      ]
+    },
+    {
+      "from": "S27",
+      "to": "S30",
+      "tiles": [
+        [
+          31,
+          11
+        ],
+        [
+          32,
+          11
+        ],
+        [
+          33,
+          11
+        ],
+        [
+          34,
+          11
+        ],
+        [
+          35,
+          11
+        ]
+      ]
+    },
+    {
+      "from": "S28",
+      "to": "W07",
+      "tiles": [
+        [
+          27,
+          11
+        ],
+        [
+          27,
+          10
+        ],
+        [
+          26,
+          9
+        ],
+        [
+          25,
+          9
+        ],
+        [
+          24,
+          9
+        ]
+      ]
+    },
+    {
+      "from": "S29",
+      "to": "W10",
+      "tiles": [
+        [
+          30,
+          21
+        ],
+        [
+          30,
+          20
+        ],
+        [
+          29,
+          19
+        ]
+      ]
+    },
+    {
+      "from": "S30",
+      "to": "W11",
+      "tiles": [
+        [
+          35,
+          11
+        ],
+        [
+          35,
+          10
+        ],
+        [
+          34,
+          9
+        ]
+      ]
+    },
+    {
+      "from": "W01",
+      "to": "R1",
+      "tiles": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "from": "W04",
+      "to": "R2",
+      "tiles": [
+        [
+          11,
+          20
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          10,
+          22
+        ],
+        [
+          9,
+          23
+        ]
+      ]
+    },
+    {
+      "from": "W11",
+      "to": "R5",
+      "tiles": [
+        [
+          34,
+          9
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          36,
+          8
+        ],
+        [
+          36,
+          7
+        ],
+        [
+          37,
+          6
+        ]
+      ]
+    }
+  ]
+}
