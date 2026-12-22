@@ -13,6 +13,7 @@ const write = (name, obj) => writeFileSync(join(OUT, name), JSON.stringify(obj, 
 write('enums.json', {
   _source: 'D40',
   resources: { grain: '粮草', coin: '刀布', iron: '兵铁', wood: '木材', stone: '石材', prestige: '威望' },
+  attributes: { vitality: '气血', agility: '身法', courage: '胆魄', loyalty: '忠义', intellect: '韬略' },
   siteKinds: {
     city: { name: '城邑', levelNames: { 1: '聚落', 2: '县邑', 3: '重镇' } },
     rural: { name: '乡野地块', levelNames: null },
@@ -159,9 +160,9 @@ const c = (iron, coin = 0, wood = 0) => ({ iron, ...(coin ? { coin } : {}), ...(
 write('economy.json', {
   _source: 'D42 §12。cities 的 upgradeCost / upgradeTurns 是升到这一级的费用和施工回合；forge.maxTier 为 0 表示没有锻坊不能锻造',
   cities: {
-    1: { slots: 2, recruitCards: 1, production: { coin: 2 }, upgradeCost: null, upgradeTurns: null },
-    2: { slots: 3, recruitCards: 2, production: { coin: 3 }, upgradeCost: { wood: 20, stone: 20, grain: 20 }, upgradeTurns: 2 },
-    3: { slots: 4, recruitCards: 3, production: { coin: 4 }, upgradeCost: { wood: 40, stone: 40, grain: 40 }, upgradeTurns: 2 },
+    1: { slots: 2, recruitCards: 1, production: { coin: 2, wood: 1 }, upgradeCost: null, upgradeTurns: null },
+    2: { slots: 3, recruitCards: 2, production: { coin: 3, wood: 1 }, upgradeCost: { wood: 20, stone: 20, grain: 20 }, upgradeTurns: 2 },
+    3: { slots: 4, recruitCards: 3, production: { coin: 4, wood: 1 }, upgradeCost: { wood: 40, stone: 40, grain: 40 }, upgradeTurns: 2 },
   },
   wonderProduction: { S08: { iron: 2 }, S27: { grain: 4 } },
   stageCaps: { 1: { roster: 16, battle: 12 }, 2: { roster: 35, battle: 25 } },

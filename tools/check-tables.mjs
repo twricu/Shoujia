@@ -310,6 +310,8 @@ ok(Object.keys(RC.byQuality).join() === '0,1,2,3', 'recruit quality 0..3');
 const rural = (b, t, l) => BD.buildings[b].byTerrain[t][l];
 eq('E01g', rural('farm', 'plain', 1).grain - 5 * K['upkeep.grain_per_soldier'], 4);
 eq('E01c', EC.cities[1].production.coin - 5 * rk(1).salary, 2);
+eq('E01w', EC.cities[1].production.wood, 1);
+ok(sameObj(Object.keys(EM.attributes), ['vitality', 'agility', 'courage', 'loyalty', 'intellect']), 'attribute names');
 eq('E01i', BD.buildings.forge.production[1].iron, 1);
 ok(sameObj(MP.sites.find((x) => x.id === 'S01').buildings[0], { building: 'forge', level: 1 }) && sameObj(MP.sites.find((x) => x.id === 'S02').buildings[0], { building: 'farm', level: 1 }), 'E01 start buildings');
 ok(EC.start.roster.siteId === 'S01' && sites.S01.owner === 'player' && sites.S02.owner === 'player', 'start sites');

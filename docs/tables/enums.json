@@ -8,6 +8,13 @@
     "stone": "石材",
     "prestige": "威望"
   },
+  "attributes": {
+    "vitality": "气血",
+    "agility": "身法",
+    "courage": "胆魄",
+    "loyalty": "忠义",
+    "intellect": "韬略"
+  },
   "siteKinds": {
     "city": {
       "name": "城邑",
