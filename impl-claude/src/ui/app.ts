@@ -84,7 +84,7 @@ export class App {
     const h = this.view.clientHeight;
     this.renderer.setSize(w, h);
     this.map.rig.resize(w, h);
-    this.battle?.rig.resize(w, h);
+    this.battle?.resize(w, h);
     this.mapLabels.resize(w, h);
     this.battleLabels.resize(w, h);
   }
@@ -521,7 +521,7 @@ export class App {
     this.openPanel({ kind: 'site', id: SITES.find((x) => isOwn(s, x.id))!.id });
     this.refresh(true);
   }
-  /** M1 的终点：占领临山城（QUESTIONS.md Q-001） */
+  /** M1 的终点：占领临山城（DEC-059） */
   private showGoal(): void {
     this.screen(`<h1>临山城已下</h1><p>县尉公孙磐伏诛，${rewardText('S10')}归你所有。</p><p>这一版做到这里为止，后面的郡县还没有开放。你可以留下来接着经营，也可以回主菜单。</p>${summary(this.state)}<div class="menu">${button('接着经营', { do: ['screen', 'stay'], cls: 'primary' })}${button('回到主菜单', { do: ['screen', 'menu'] })}</div>`, {
       stay: () => undefined, menu: () => this.showMenu(),

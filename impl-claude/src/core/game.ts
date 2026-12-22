@@ -7,7 +7,7 @@ import { cultivationGain, gainCultivation, generateCandidate, meritGain, prestig
 import { addCost, findRoute, growth, isOwn, ownCities, siteProduction } from './map';
 import { actualAttr, clamp } from './panel';
 import { rngOf, type Rng } from './rng';
-import { M1_GOAL_SITE } from './scope';
+import { M1_GOAL_SITE, RULES } from './scope';
 import { sortForBattle } from './setup';
 import type { BattleResult, BattleSetup, Cost, ForgeWeapon, GameState, Item, ItemId, MapPointId, March, SiteId, SiteState, Soldier, SoldierId } from './types';
 
@@ -93,7 +93,7 @@ export function startTurn(state: GameState, rng: Rng = rngOf(state)): TurnReport
     let d = 0;
     if (report.hungry) d += K['loyalty.hungry'];
     if (report.unpaid && s.rank >= 2) d += K['loyalty.unpaid'];
-    if (s.realm - s.rank >= K['loyalty.mismatch_gap']) d += K['loyalty.mismatch'];
+    if (RULES.mismatchPenalty && s.realm - s.rank >= K['loyalty.mismatch_gap']) d += K['loyalty.mismatch'];
     s.base.loyalty = clamp(s.base.loyalty + d, 0, 100);
   }
   // 7 离队
@@ -197,7 +197,7 @@ function captureSite(state: GameState, siteId: SiteId, rng: Rng): CaptureReport 
     const u = UNIQUES[id];
     rewards.push(addItem(state, { kind: 'weapon', weaponType: u.weaponType, tier: u.tier, affixes: [...u.affixes], uniqueId: u.id }));
   }
-  // M1 到这里为止：不进入第二阶段（QUESTIONS.md Q-001）
+  // M1 到这里为止：不进入第二阶段（DEC-059）
   return { siteId, rewards, recovered, goal };
 }
 

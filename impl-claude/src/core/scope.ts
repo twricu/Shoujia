@@ -5,3 +5,6 @@
 export const M1_HIDDEN_BUILDINGS: readonly string[] = ['infirmary', 'wall'];
 /** M1 的终点：首次占领这个据点（不进入第二阶段） */
 export const M1_GOAL_SITE = 'S10';
+
+/** 每回合扣忠义的规则开关。M1 没有晋升，"德不配位"无法解除，先不扣（DEC-059）；做 M2 时改成 true */
+export const RULES = { mismatchPenalty: false };

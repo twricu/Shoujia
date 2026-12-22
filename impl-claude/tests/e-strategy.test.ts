@@ -1,6 +1,7 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, onTestFinished } from 'vitest';
 import { build, cancelConstruction, checkBuild, demolish, dispatch, forge, recruit, redirect, smelt, stationed, upgradeBuilding, addItem, equip } from '../src/core/actions';
 import { battleSetup, finishTurn, marchStep, settleBattle, startTurn } from '../src/core/game';
+import { RULES } from '../src/core/scope';
 import { findRoute, growth, garrisonCount } from '../src/core/map';
 import { soldierUnit } from '../src/core/setup';
 import { seededRng } from '../src/core/rng';
@@ -19,7 +20,7 @@ const fakeResult = (s: GameState, soldierIds: number[], outcome: BattleResult['o
 describe('E 组：产出、维持与招募', () => {
   it('E01 开局状态的回合开始结算', () => {
     const s = game();
-    expect(delta(s, () => startTurn(s))).toEqual({ grain: 4, coin: 2, iron: 1 });
+    expect(delta(s, () => startTurn(s))).toEqual({ grain: 4, coin: 2, iron: 1, wood: 1 });
   });
   it('E02 缺粮', () => {
     const s = give(game(), { grain: 3 });
@@ -40,7 +41,17 @@ describe('E 组：产出、维持与招募', () => {
     t.sites.S01.slots[1] = { building: 'barracks', level: 2, spentWood: 0, spentStone: 0 };
     expect(delta(t, () => recruit(t, 'S01', 0))).toEqual({ coin: -6 });
   });
-  it('E07 缺粮且德不配位，忠义过低离队，装备回到军备库', () => {
+  it('M1 暂停德不配位的惩罚（DEC-059）', () => {
+    const s = game();
+    const x = s.roster[0];
+    Object.assign(x, { realm: 3, rank: 1 });
+    const before = x.base.loyalty;
+    startTurn(s);
+    expect(x.base.loyalty).toBe(before);
+  });
+  it('E07（M2 验收，打开开关测）缺粮且德不配位，忠义过低离队，装备回到军备库', () => {
+    RULES.mismatchPenalty = true;
+    onTestFinished(() => { RULES.mismatchPenalty = false; });
     const s = give(game(), { grain: 0 });
     s.sites.S02.slots = [null];
     const x = s.roster[0];
@@ -72,7 +83,7 @@ describe('E 组：产出、维持与招募', () => {
     const s = own(game(), 'S04', 'S03');
     s.sites.S04.slots = [{ building: 'lumber', level: 1, spentWood: 3, spentStone: 0 }];
     s.sites.S03.slots = [{ building: 'quarry', level: 1, spentWood: 6, spentStone: 0 }];
-    expect(delta(s, () => startTurn(s))).toMatchObject({ wood: 6, stone: 6 });
+    expect(delta(s, () => startTurn(s))).toMatchObject({ wood: 7, stone: 6 });
   });
   it('E22 新兵驻在招募他的城邑，疲劳 0', () => {
     const s = game();

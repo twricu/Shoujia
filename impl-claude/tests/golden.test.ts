@@ -1,10 +1,10 @@
-// 重放 golden/ 里的标准战斗记录，按 D64 §5 的标准核对
+// 重放 docs/golden/ 里的标准战斗记录，按 D64 §5 的标准核对
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { recordBattle } from '../src/core/battle';
 import type { BattleRecord } from '../src/core/types';
 
-const dir = new URL('../golden/', import.meta.url);
+const dir = new URL('../../docs/golden/', import.meta.url);
 const files = readdirSync(dir).filter((f) => f.endsWith('.json'));
 
 describe('标准战斗记录', () => {

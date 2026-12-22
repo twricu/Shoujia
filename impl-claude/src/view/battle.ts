@@ -75,7 +75,7 @@ export class BattleView implements View {
     this.events = events;
     this.lit = makeScene('#c5cdc6', 32, [90, 180]);
     this.scene = this.lit.scene;
-    this.rig = new CameraRig({ near: [7, 20], far: [70, 55], fov: 38, bounds: [0, 0, W, H], target: [W / 2, 0.6, H / 2 + 1], zoom: 0.84 });
+    this.rig = new CameraRig({ near: [7, 20], far: [70, 55], fov: 38, bounds: [0, 0, W, H], target: [W / 2, 0.6, H / 2 + 1], zoom: 1 });
     this.buildField();
     this.actors = battle.units.map((u) => this.makeActor(u, u.isPlayer ? 'player' : enemyFaction));
     for (const a of this.actors) this.byId.set(a.u.unitId, a);
@@ -84,6 +84,15 @@ export class BattleView implements View {
     this.targetRing = new THREE.Mesh(targetGeometry, basic('#d23a24', 0.9));
     this.targetRing.visible = false;
     this.scene.add(this.slots, this.targetRing);
+  }
+
+  /** 窗口大小变化。玩家没动过镜头时，重新取景到能看到双方全部的人 */
+  resize(w: number, h: number): void {
+    this.rig.resize(w, h);
+    if (this.rig.touched || !w || !h) return;
+    // 每人取脚下和头顶血条两个点；画面四周给顶栏、兵种按钮和半条血条留出位置
+    const points = this.actors.flatMap(({ u, figure }) => [0, figure.mounted ? 3 : 2.5].map((y) => new THREE.Vector3(u.pos.x, y, H - u.pos.y)));
+    this.rig.fit(points, [36 / w, 72 / h, 1 - 36 / w, 1 - 76 / h]);
   }
 
   private buildField(): void {

@@ -47,10 +47,12 @@ export class CameraRig {
   zoom: number;
   yaw: number;
   distance = 1;
+  /** 玩家动过镜头之后，窗口变化时就不再自动取景 */
+  touched = false;
   private z: number;
   private readonly o: RigOptions;
   constructor(o: RigOptions) {
-    this.o = o;
+    this.o = { ...o };
     this.camera = new THREE.PerspectiveCamera(o.fov, 1, 0.1, 500);
     this.target = new THREE.Vector3(...o.target);
     this.goal = this.target.clone();
@@ -59,25 +61,55 @@ export class CameraRig {
   }
   update(dt: number, move: { x: number; z: number; turn: number }): void {
     const k = Math.min(1, dt * 9);
-    const { near, far } = this.o;
     this.z += (this.zoom - this.z) * k;
-    this.distance = near[0] * (far[0] / near[0]) ** this.z;
-    const pitch = THREE.MathUtils.degToRad(near[1] + (far[1] - near[1]) * this.z);
     this.yaw += move.turn * dt * 1.6;
+    if (move.turn) this.touched = true;
     if (move.x || move.z) this.pan(move.x * dt * this.distance * 0.8, move.z * dt * this.distance * 0.8);
     this.target.lerp(this.goal, k);
+    this.pose();
+  }
+  private pose(): void {
+    const { near, far } = this.o;
+    this.distance = near[0] * (far[0] / near[0]) ** this.z;
+    const pitch = THREE.MathUtils.degToRad(near[1] + (far[1] - near[1]) * this.z);
     const h = Math.cos(pitch) * this.distance;
     this.camera.position.set(this.target.x + Math.sin(this.yaw) * h, this.target.y + Math.sin(pitch) * this.distance, this.target.z + Math.cos(this.yaw) * h);
     this.camera.lookAt(this.target);
+  }
+  /**
+   * 立刻把镜头拉到刚好装下所有点（D60 §7：开战时要看到双方全部的人）。
+   * box 是画面里可用的范围 [左, 上, 右, 下]，按 0~1 计；窗口太窄、拉到最远也装不下时，放宽最远距离。
+   */
+  fit(points: THREE.Vector3[], box: [number, number, number, number]): void {
+    const v = new THREE.Vector3();
+    const inside = (z: number): boolean => {
+      this.z = z;
+      this.pose();
+      this.camera.updateMatrixWorld();
+      return points.every((p) => {
+        v.copy(p).project(this.camera);
+        const x = (v.x + 1) / 2;
+        const y = (1 - v.y) / 2;
+        return x >= box[0] && x <= box[2] && y >= box[1] && y <= box[3];
+      });
+    };
+    this.target.copy(this.goal);
+    for (let i = 0; i < 40 && !inside(1); i++) this.o.far = [this.o.far[0] * 1.05, this.o.far[1]];
+    let lo = 0;
+    let hi = 1;
+    while (hi - lo > 0.002) { const mid = (lo + hi) / 2; if (inside(mid)) hi = mid; else lo = mid; }
+    inside(hi);
+    this.zoom = hi;
   }
   pan(x: number, z: number): void {
     const c = Math.cos(this.yaw);
     const s = Math.sin(this.yaw);
     const b = this.o.bounds;
+    this.touched = true;
     this.goal.x = THREE.MathUtils.clamp(this.goal.x + x * c + z * s, b[0], b[2]);
     this.goal.z = THREE.MathUtils.clamp(this.goal.z - x * s + z * c, b[1], b[3]);
   }
-  wheel(deltaY: number): void { this.zoom = THREE.MathUtils.clamp(this.zoom + deltaY * 0.0008, 0, 1); }
+  wheel(deltaY: number): void { this.touched = true; this.zoom = THREE.MathUtils.clamp(this.zoom + deltaY * 0.0008, 0, 1); }
   resize(w: number, h: number): void { this.camera.aspect = w / h; this.camera.updateProjectionMatrix(); }
 }
 

@@ -5,7 +5,7 @@ import { growth } from '../core/map';
 import type { AttrId, Cost, GameState, Item, ResourceId, SiteId, Soldier, UnitClass } from '../core/types';
 import { esc } from './dom';
 
-export const ATTR_NAMES: Record<AttrId, string> = { vitality: '气血', agility: '身法', courage: '胆魄', loyalty: '忠义', intellect: '韬略' };
+export const ATTR_NAMES: Record<AttrId, string> = ENUMS.attributes;
 export const RESOURCE_IDS = Object.keys(ENUMS.resources) as ResourceId[];
 export const className = (c: UnitClass): string => ENUMS.unitClasses[c].name;
 export const turnName = (n: number): string => `第 ${n} 旬`;
