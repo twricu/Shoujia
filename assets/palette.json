@@ -1,0 +1,45 @@
+{
+  "_source": "D63 §4。键为材质名；换色只改这几种材质的基础颜色，不换贴图、不换模型",
+  "factions": {
+    "player": "#3B6FC4",
+    "neutral": "#8C8478",
+    "xianwei": "#B5522F",
+    "warlord_a": "#4E7F6A",
+    "warlord_b": "#A8322E",
+    "junshou": "#6A4A8C"
+  },
+  "weaponMetal": {
+    "1": "#9A9C9C",
+    "2": "#B9C2C8",
+    "3": "#A9C6E0",
+    "4": "#7E7A94",
+    "5": "#C9583A"
+  },
+  "tierTrim": {
+    "1": "#C9C5BC",
+    "2": "#4CAF50",
+    "3": "#2196F3",
+    "4": "#9C27B0",
+    "5": "#FFC107"
+  },
+  "armorPlate": {
+    "light": {
+      "1": "#8A6A48",
+      "2": "#6B4A34",
+      "3": "#7F8B84"
+    },
+    "heavy": {
+      "1": "#7C7F82",
+      "2": "#9BA4AB",
+      "3": "#3E4450"
+    }
+  },
+  "tiles": {
+    "plain": "#9DB062",
+    "forest": "#7C9A55",
+    "hill": "#A3925F",
+    "water": "#4F8FB8",
+    "pass": "#A89B84",
+    "city": "#B5A67C"
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "_source": "D63。由 tools/gen-assets.mjs 生成；键与 D40 的 ID 一致；file 相对 assets/ 目录",
+  "version": 1,
+  "unit": {
+    "body": {
+      "file": "models/unit/body.glb",
+      "bones": [
+        "root",
+        "hips",
+        "spine",
+        "chest",
+        "head",
+        "upperarm_l",
+        "forearm_l",
+        "hand_l",
+        "upperarm_r",
+        "forearm_r",
+        "hand_r",
+        "thigh_l",
+        "shin_l",
+        "foot_l",
+        "thigh_r",
+        "shin_r",
+        "foot_r"
+      ],
+      "sockets": [
+        "grip_r",
+        "grip_l",
+        "strap_l",
+        "back"
+      ],
+      "lower": {
+        "idle": "low_idle",
+        "move": "low_run",
+        "mounted": "low_ride"
+      },
+      "upperRout": "up_rout",
+      "down": "full_down",
+      "clips": {
+        "up_blade_idle": {
+          "layer": "upper",
+          "loop": true,
+          "duration": 1.8
+        },
+        "up_pole_idle": {
+          "layer": "upper",
+          "loop": true,
+          "duration": 1.8
+        },
+        "up_bow_idle": {
+          "layer": "upper",
+          "loop": true,
+          "duration": 1.8
+        },
+        "up_crossbow_idle": {
+          "layer": "upper",
+          "loop": true,
+          "duration": 1.8
+        },
+        "up_ride_idle": {
+          "layer": "upper",
+          "loop": true,
+          "duration": 1.8
+        },
+        "up_blade_slash": {
+          "layer": "upper",
+          "loop": false,
+          "duration": 0.6,
+          "hitAt": 0.2
+        },
+        "up_pole_thrust": {
+          "layer": "upper",
+          "loop": false,
+          "duration": 0.65,
+          "hitAt": 0.2
+        },
+        "up_pole_swing": {
+          "layer": "upper",
+          "loop": false,
+          "duration": 0.75,
+          "hitAt": 0.27
+        },
+        "up_bow_shoot": {
+          "layer": "upper",
+          "loop": false,
+          "duration": 0.8,
+          "hitAt": 0.22
+        },
+        "up_crossbow_shoot": {
+          "layer": "upper",
+          "loop": false,
+          "duration": 1,
+          "hitAt": 0.16
+        },
+        "up_ride_thrust": {
+          "layer": "upper",
+          "loop": false,
+          "duration": 0.65,
+          "hitAt": 0.2
+        },
+        "up_rout": {
+          "layer": "upper",
+          "loop": true,
+          "duration": 0.5
+        },
+        "low_idle": {
+          "layer": "lower",
+          "loop": true,
+          "duration": 1.8
+        },
+        "low_run": {
+          "layer": "lower",
+          "loop": true,
+          "duration": 0.56
+        },
+        "low_ride": {
+          "layer": "lower",
+          "loop": true,
+          "duration": 1.8
+        },
+        "full_down": {
+          "layer": "full",
+          "loop": false,
+          "duration": 0.7
+        }
+      }
+    },
+    "horse": {
+      "file": "models/unit/horse.glb",
+      "bones": [
+        "h_root",
+        "h_body",
+        "h_neck",
+        "h_head",
+        "h_tail",
+        "h_leg_fl",
+        "h_shin_fl",
+        "h_leg_fr",
+        "h_shin_fr",
+        "h_leg_bl",
+        "h_shin_bl",
+        "h_leg_br",
+        "h_shin_br"
+      ],
+      "sockets": [
+        "rider"
+      ],
+      "idle": "horse_idle",
+      "move": "horse_run",
+      "down": "horse_down",
+      "clips": {
+        "horse_idle": {
+          "layer": "full",
+          "loop": true,
+          "duration": 2.4
+        },
+        "horse_run": {
+          "layer": "full",
+          "loop": true,
+          "duration": 0.44
+        },
+        "horse_down": {
+          "layer": "full",
+          "loop": false,
+          "duration": 0.7
+        }
+      }
+    }
+  },
+  "weapons": {
+    "fist": {
+      "file": "models/weapon/fist.glb",
+      "upperIdle": "up_pole_idle",
+      "upperAttack": "up_pole_swing"
+    },
+    "ring_sword": {
+      "file": "models/weapon/ring_sword.glb",
+      "upperIdle": "up_blade_idle",
+      "upperAttack": "up_blade_slash"
+    },
+    "spear": {
+      "file": "models/weapon/spear.glb",
+      "upperIdle": "up_pole_idle",
+      "upperAttack": "up_pole_thrust"
+    },
+    "ji": {
+      "file": "models/weapon/ji.glb",
+      "upperIdle": "up_pole_idle",
+      "upperAttack": "up_pole_swing"
+    },
+    "bow": {
+      "file": "models/weapon/bow.glb",
+      "upperIdle": "up_bow_idle",
+      "upperAttack": "up_bow_shoot"
+    },
+    "crossbow": {
+      "file": "models/weapon/crossbow.glb",
+      "upperIdle": "up_crossbow_idle",
+      "upperAttack": "up_crossbow_shoot"
+    },
+    "lance": {
+      "file": "models/weapon/lance.glb",
+      "upperIdle": "up_ride_idle",
+      "upperAttack": "up_ride_thrust",
+      "mount": "horse"
+    }
+  },
+  "armors": {
+    "none": null,
+    "light": {
+      "file": "models/armor/light.glb"
+    },
+    "heavy": {
+      "file": "models/armor/heavy.glb"
+    }
+  },
+  "map": {
+    "tile": {
+      "file": "models/map/tile.glb"
+    },
+    "tree": {
+      "file": "models/map/tree.glb"
+    },
+    "rock": {
+      "file": "models/map/rock.glb"
+    },
+    "hill": {
+      "file": "models/map/hill.glb"
+    },
+    "bridge": {
+      "file": "models/map/bridge.glb"
+    },
+    "city_1": {
+      "file": "models/map/city_1.glb"
+    },
+    "city_2": {
+      "file": "models/map/city_2.glb"
+    },
+    "city_3": {
+      "file": "models/map/city_3.glb"
+    },
+    "b_farm": {
+      "file": "models/map/b_farm.glb"
+    },
+    "b_lumber": {
+      "file": "models/map/b_lumber.glb"
+    },
+    "b_mine": {
+      "file": "models/map/b_mine.glb"
+    },
+    "b_quarry": {
+      "file": "models/map/b_quarry.glb"
+    },
+    "b_market": {
+      "file": "models/map/b_market.glb"
+    },
+    "b_barracks": {
+      "file": "models/map/b_barracks.glb"
+    },
+    "b_forge": {
+      "file": "models/map/b_forge.glb"
+    },
+    "b_office": {
+      "file": "models/map/b_office.glb"
+    },
+    "b_granary": {
+      "file": "models/map/b_granary.glb"
+    },
+    "b_infirmary": {
+      "file": "models/map/b_infirmary.glb"
+    },
+    "b_wall": {
+      "file": "models/map/b_wall.glb"
+    },
+    "b_site": {
+      "file": "models/map/b_site.glb"
+    },
+    "wonder_S08": {
+      "file": "models/map/wonder_S08.glb"
+    },
+    "wonder_S27": {
+      "file": "models/map/wonder_S27.glb"
+    },
+    "camp": {
+      "file": "models/map/camp.glb"
+    },
+    "banner": {
+      "file": "models/map/banner.glb"
+    }
+  },
+  "files": {
+    "unit/body": {
+      "triangles": 320,
+      "bytes": 101584
+    },
+    "unit/horse": {
+      "triangles": 264,
+      "bytes": 47180
+    },
+    "weapon/fist": {
+      "triangles": 52,
+      "bytes": 5244
+    },
+    "weapon/ring_sword": {
+      "triangles": 192,
+      "bytes": 18128
+    },
+    "weapon/spear": {
+      "triangles": 80,
+      "bytes": 8452
+    },
+    "weapon/ji": {
+      "triangles": 88,
+      "bytes": 8440
+    },
+    "weapon/bow": {
+      "triangles": 200,
+      "bytes": 18088
+    },
+    "weapon/crossbow": {
+      "triangles": 128,
+      "bytes": 12516
+    },
+    "weapon/lance": {
+      "triangles": 68,
+      "bytes": 7608
+    },
+    "armor/light": {
+      "triangles": 444,
+      "bytes": 40752
+    },
+    "armor/heavy": {
+      "triangles": 540,
+      "bytes": 49560
+    },
+    "map/tile": {
+      "triangles": 20,
+      "bytes": 2300
+    },
+    "map/tree": {
+      "triangles": 60,
+      "bytes": 6396
+    },
+    "map/rock": {
+      "triangles": 24,
+      "bytes": 2608
+    },
+    "map/hill": {
+      "triangles": 64,
+      "bytes": 6060
+    },
+    "map/bridge": {
+      "triangles": 84,
+      "bytes": 7512
+    },
+    "map/city_1": {
+      "triangles": 176,
+      "bytes": 15332
+    },
+    "map/city_2": {
+      "triangles": 404,
+      "bytes": 32348
+    },
+    "map/city_3": {
+      "triangles": 532,
+      "bytes": 41520
+    },
+    "map/b_farm": {
+      "triangles": 84,
+      "bytes": 8132
+    },
+    "map/b_lumber": {
+      "triangles": 96,
+      "bytes": 8944
+    },
+    "map/b_mine": {
+      "triangles": 84,
+      "bytes": 8104
+    },
+    "map/b_quarry": {
+      "triangles": 60,
+      "bytes": 5192
+    },
+    "map/b_market": {
+      "triangles": 144,
+      "bytes": 13056
+    },
+    "map/b_barracks": {
+      "triangles": 128,
+      "bytes": 11896
+    },
+    "map/b_forge": {
+      "triangles": 72,
+      "bytes": 7872
+    },
+    "map/b_office": {
+      "triangles": 48,
+      "bytes": 6140
+    },
+    "map/b_granary": {
+      "triangles": 124,
+      "bytes": 11040
+    },
+    "map/b_infirmary": {
+      "triangles": 84,
+      "bytes": 8120
+    },
+    "map/b_wall": {
+      "triangles": 60,
+      "bytes": 6400
+    },
+    "map/b_site": {
+      "triangles": 128,
+      "bytes": 10660
+    },
+    "map/wonder_S08": {
+      "triangles": 112,
+      "bytes": 10752
+    },
+    "map/wonder_S27": {
+      "triangles": 228,
+      "bytes": 19108
+    },
+    "map/camp": {
+      "triangles": 76,
+      "bytes": 8688
+    },
+    "map/banner": {
+      "triangles": 56,
+      "bytes": 6092
+    }
+  }
+}

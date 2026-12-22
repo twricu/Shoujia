@@ -1,0 +1,9 @@
+{
+  "name": "shoujia-samples",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "vite": "8.4.4" }
+}
